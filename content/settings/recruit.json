@@ -10,12 +10,12 @@
     "en": "The next recruiting schedule will be announced here and on Instagram (@dsl_yonsei) once confirmed."
   },
   "title": {
-    "ko": "16기 신입 학회원 모집",
-    "en": "Recruiting the 16th Cohort"
+    "ko": "17기 신입 학회원 모집",
+    "en": "Recruiting the 17th Cohort"
   },
   "intro": {
-    "ko": "데이터로 성장하고 싶은 연세인을 기다립니다. 지원서 제출 및 문의: dsl16th.recruiting@gmail.com · 010-5501-6850",
-    "en": "We’re looking for Yonsei students who want to grow with data. Applications & inquiries: dsl16th.recruiting@gmail.com · 010-5501-6850"
+    "ko": "데이터로 성장하고 싶은 연세인을 기다립니다. 지원서 제출 및 문의: dsl17th.recruiting@gmail.com · 010-9996-5660",
+    "en": "We’re looking for Yonsei students who want to grow with data. Applications & inquiries: dsl17th.recruiting@gmail.com · 010-9996-5660"
   },
   "timelineTitle": {
     "ko": "모집 일정",
@@ -23,28 +23,28 @@
   },
   "timeline": [
     {
-      "date": "06.24 (수) 23:59",
+      "date": "12.23 (수) 23:59",
       "label": {
         "ko": "서류 마감",
         "en": "Application deadline"
       }
     },
     {
-      "date": "06.26 (금)",
+      "date": "12.24 (목)",
       "label": {
         "ko": "서류 합격자 발표",
         "en": "Screening results"
       }
     },
     {
-      "date": "06.27 – 06.28",
+      "date": "12.26(토) – 12.27(일)",
       "label": {
         "ko": "면접",
         "en": "Interviews"
       }
     },
     {
-      "date": "06.30 (화)",
+      "date": "12.30 (수)",
       "label": {
         "ko": "최종 합격자 발표",
         "en": "Final results"
