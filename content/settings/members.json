@@ -1,0 +1,38 @@
+{
+  "title": {
+    "ko": "활동 구성원",
+    "en": "Members"
+  },
+  "intro": {
+    "ko": "현재 Data Science Lab에서 활동 중인 15기·16기 학회원을 소개합니다.",
+    "en": "The active 15th & 16th cohort members of DSL."
+  },
+  "leads": [],
+  "compositionTitle": {
+    "ko": "학회원 구성",
+    "en": "Membership"
+  },
+  "composition": [
+    {
+      "value": "32",
+      "label": {
+        "ko": "15·16기 활동 인원",
+        "en": "Active members"
+      }
+    },
+    {
+      "value": "13",
+      "label": {
+        "ko": "전공 학과 수",
+        "en": "Majors represented"
+      }
+    },
+    {
+      "value": "8:2",
+      "label": {
+        "ko": "이공 : 상경·인문 비율",
+        "en": "STEM : non-STEM ratio"
+      }
+    }
+  ]
+}

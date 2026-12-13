@@ -1,0 +1,50 @@
+{
+  "id": "e251-climate",
+  "semester": "2025-1",
+  "order": 100,
+  "type": "eda",
+  "field": "da",
+  "awarded": false,
+  "thumb": "assets/projects/thumbs/e251-climate.webp",
+  "file": null,
+  "title": {
+    "ko": "기후동행카드 범위 확장을 위한 데이터 기반 분석 및 제안",
+    "en": "Expanding the Climate Card: A Data-Driven Proposal"
+  },
+  "summary": {
+    "ko": "지하철 이동·승하차 데이터와 DiD 분석으로 기후동행카드 확대 구간과 최적 가격을 산정",
+    "en": "Subway flow data and DiD analysis to pick expansion segments and price points for Seoul’s Climate Card"
+  },
+  "overview": {
+    "ko": "도시환경팀은 수도권 도시철도 중심의 기후동행카드 범위 확장을 위해 다양한 교통 데이터와 인구·상권 데이터를 활용해 분석을 수행했습니다. 지하철 이용자의 이동 경로 및 승하차 수요를 분석해 적용 범위 확대가 필요한 주요 역과 구간을 선정하고, DiD(Difference-in-Differences) 분석으로 정책 시행에 따른 승객 수 변화를 평가했습니다. 추가로 머신러닝·딥러닝 모델로 예측한 승객 수를 기반으로 클러스터링을 수행해 최적의 카드 가격을 산정했습니다.",
+    "en": "The urban-environment team analyzed transit, population and commercial data to guide expansion of Seoul’s Climate Card across the metropolitan rail network. Passenger routes and boarding demand identified priority stations and segments, a difference-in-differences analysis measured ridership changes after the policy, and clustering on ML/DL ridership forecasts derived optimal card prices."
+  },
+  "tech": [
+    "Difference-in-Differences",
+    "ML · DL Forecasting",
+    "Clustering",
+    "Transit Data"
+  ],
+  "result": {
+    "ko": "빅데이터 기반의 정량적 접근으로 정책 결정을 지원하고 이용자 중심의 교통 정책 수립 방향을 제시했습니다.",
+    "en": "Supported policy decisions with quantitative evidence and charted a user-centered transit policy direction."
+  },
+  "team": [
+    {
+      "name": "김건우",
+      "cohort": 12
+    },
+    {
+      "name": "김은희",
+      "cohort": 12
+    },
+    {
+      "name": "박시현",
+      "cohort": 13
+    },
+    {
+      "name": "박세현",
+      "cohort": 13
+    }
+  ]
+}

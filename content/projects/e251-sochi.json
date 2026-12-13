@@ -1,0 +1,54 @@
+{
+  "id": "e251-sochi",
+  "semester": "2025-1",
+  "order": 120,
+  "type": "eda",
+  "field": "da",
+  "awarded": false,
+  "thumb": "assets/projects/thumbs/e251-sochi.webp",
+  "file": null,
+  "title": {
+    "ko": "2014 소치올림픽 판정 논란 공정성 분석",
+    "en": "Fairness of Judging at the 2014 Sochi Olympics"
+  },
+  "summary": {
+    "ko": "미디어·선수 기록·심판·국가 관점에서 여자 피겨 판정의 일관성과 편향을 분석",
+    "en": "Examining consistency and bias in women’s figure-skating judging across media, records, judges and nations"
+  },
+  "overview": {
+    "ko": "스포츠팀은 2014년 소치 동계올림픽 여자 피겨 스케이팅 판정 논란을 미디어, 선수 기록, 심판, 국가 등 다양한 관점에서 분석했습니다. 여러 분석 도구를 활용한 결과 피겨 스케이팅은 심판의 주관적 판단이 점수에 반영되는 종목이기 때문에 점수의 일관성이 떨어지는 경향이 있음을 확인했고, 강대국 출신 선수들이 상대적으로 높은 점수를 받는 경향도 발견했습니다.",
+    "en": "The sports team analyzed the 2014 Sochi women’s figure-skating judging controversy from the perspectives of media, athlete records, judges and nations. The analysis showed that scores in a subjectively judged sport tend to be inconsistent, and that skaters from powerful nations tended to receive relatively higher marks."
+  },
+  "tech": [
+    "EDA",
+    "Statistical Analysis",
+    "Figure Skating Scoring Data",
+    "Python"
+  ],
+  "result": {
+    "ko": "공정한 스포츠 환경 조성을 위해 심판 판정의 투명성을 강화할 필요가 있음을 제안했습니다.",
+    "en": "Recommended greater transparency in judging to ensure fair competition."
+  },
+  "team": [
+    {
+      "name": "신영군",
+      "cohort": 12
+    },
+    {
+      "name": "김민규",
+      "cohort": 12
+    },
+    {
+      "name": "박수빈",
+      "cohort": 13
+    },
+    {
+      "name": "이유주",
+      "cohort": 13
+    },
+    {
+      "name": "조지성",
+      "cohort": 13
+    }
+  ]
+}

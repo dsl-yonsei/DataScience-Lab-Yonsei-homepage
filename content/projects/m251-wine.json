@@ -1,0 +1,54 @@
+{
+  "id": "m251-wine",
+  "semester": "2025-1",
+  "order": 60,
+  "type": "modeling",
+  "field": "rec",
+  "awarded": false,
+  "thumb": "assets/projects/thumbs/m251-wine.webp",
+  "file": null,
+  "title": {
+    "ko": "The Right Wine for You",
+    "en": "The Right Wine for You"
+  },
+  "summary": {
+    "ko": "Vivino 크롤링 벤치마크에서 희소 그래프 데이터용 하이브리드 추천 모델 비교",
+    "en": "Benchmarking hybrid recommenders for sparse graph data on a self-crawled Vivino dataset"
+  },
+  "overview": {
+    "ko": "추천시스템팀은 와인 추천을 주제로 희소성이 강한 그래프 데이터에서의 하이브리드 추천 시스템 구축을 진행했습니다. Vivino 사이트를 직접 크롤링해 벤치마크를 구축하고, 기존 사용자와 신규 사용자 모두를 위한 추천을 목표로 하이브리드 추천 시스템 4가지와 baseline인 LightGCN을 구현해 성능을 비교했습니다. LightGCN·KGAT·MCCF·MKR·Gformer 중 Gformer가 Recall@20, NDCG@20, Precision@20 모두에서 가장 좋은 성능을 보였습니다.",
+    "en": "The RecSys team built hybrid recommenders for highly sparse graph data using wine as the domain. It crawled Vivino to create a benchmark, targeted both existing and new users, and compared four hybrid models against a LightGCN baseline. Among LightGCN, KGAT, MCCF, MKR and Gformer, Gformer scored highest on Recall@20, NDCG@20 and Precision@20."
+  },
+  "tech": [
+    "LightGCN",
+    "KGAT",
+    "MCCF · MKR",
+    "Gformer"
+  ],
+  "result": {
+    "ko": "Gformer가 Recall@20·NDCG@20·Precision@20 전 지표에서 최고 성능을 기록하며 희소 데이터에 강한 모델임을 확인했습니다.",
+    "en": "Gformer led on every metric, proving the most robust model for sparse data."
+  },
+  "team": [
+    {
+      "name": "한은결",
+      "cohort": 11
+    },
+    {
+      "name": "김민규",
+      "cohort": 12
+    },
+    {
+      "name": "김선기",
+      "cohort": 13
+    },
+    {
+      "name": "박세현",
+      "cohort": 13
+    },
+    {
+      "name": "정주은",
+      "cohort": 13
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "m252-quant",
+  "semester": "2025-2",
+  "order": 50,
+  "type": "modeling",
+  "field": "rl",
+  "awarded": false,
+  "thumb": "assets/projects/thumbs/m252-quant.webp",
+  "file": null,
+  "title": {
+    "ko": "팩터 퀀트 트레이딩 자동화",
+    "en": "Automated Factor Quant Trading with RL"
+  },
+  "summary": {
+    "ko": "금융 뉴스 JEPA 임베딩을 강화학습 정책에 통합한 뉴스 기반 포트폴리오 운용",
+    "en": "News-driven portfolio management that feeds JEPA news embeddings into an RL trading policy"
+  },
+  "overview": {
+    "ko": "강화학습팀은 금융 뉴스에서 시장 맥락을 학습한 임베딩을 활용해 포트폴리오를 자동으로 운용하는 뉴스 기반 RL 트레이딩 시스템을 구축했습니다. JEPA 방식으로 금융 뉴스 헤드라인을 학습해 일별 시장 임베딩을 생성하고, 이를 가격 정보 및 포트폴리오 상태와 결합한 강화학습 환경을 구성했습니다. Transformer 기반 정책망을 갖춘 SAC·Q-learning 에이전트를 훈련해 거래비용·포지션 제약·현금 보유를 고려한 자산 비중을 결정하도록 했으며, 뉴스 임베딩과 재무지표의 상관 분석, 시퀀스 길이·집계 방식 비교 실험을 거쳐 백테스트로 수익률·변동성·샤프지수를 평가했습니다.",
+    "en": "The RL team built a news-driven trading system that manages a portfolio using market-context embeddings learned from financial news. Daily market embeddings were trained JEPA-style on headlines and combined with prices and portfolio state into an RL environment; SAC and Q-learning agents with Transformer policy networks allocated assets under transaction costs, position limits and cash constraints. Experiments compared sequence lengths and aggregation schemes, and backtests evaluated return, volatility and Sharpe ratio."
+  },
+  "tech": [
+    "JEPA",
+    "SAC · Q-learning",
+    "Transformer",
+    "Backtesting"
+  ],
+  "result": {
+    "ko": "텍스트 기반 시장 신호를 강화학습 정책에 통합하는 접근을 제시하고, 뉴스가 시장 국면 전환 포착에 기여하는 정도를 정량적으로 검증했습니다.",
+    "en": "Integrated text-based market signals into an RL policy and quantified how news helps detect regime shifts."
+  },
+  "team": [
+    {
+      "name": "박수빈",
+      "cohort": 13
+    },
+    {
+      "name": "조지성",
+      "cohort": 13
+    },
+    {
+      "name": "권나연",
+      "cohort": 14
+    },
+    {
+      "name": "박창용",
+      "cohort": 14
+    }
+  ]
+}

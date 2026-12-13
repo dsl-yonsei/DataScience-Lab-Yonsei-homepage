@@ -1,0 +1,50 @@
+{
+  "id": "m251-jobfit",
+  "semester": "2025-1",
+  "order": 30,
+  "type": "modeling",
+  "field": "nlp",
+  "awarded": false,
+  "thumb": "assets/projects/thumbs/m251-jobfit.webp",
+  "file": null,
+  "title": {
+    "ko": "JOB: Job-fit Optimization via Behavioral AI",
+    "en": "JOB: Job-fit Optimization via Behavioral AI"
+  },
+  "summary": {
+    "ko": "5천 건 채용 공고를 BGE-m3 임베딩으로 검색하고 LLM이 매칭 근거를 설명하는 추천 서비스",
+    "en": "Semantic search over 5k job postings with BGE-m3 and LLM-written match explanations"
+  },
+  "overview": {
+    "ko": "NLP1팀은 취업 시장의 정보 과부하와 의미 불일치 문제를 해결하기 위해 5천여 건의 개발·경영·마케팅 공고를 크롤링·정제하고 BGE-m3 임베딩과 ChromaDB 기반 벡터 검색 파이프라인을 구축했습니다. 하드 필터(경력·지역·근무형태)와 소프트 필터(자격·복지 키워드)를 계층적으로 적용해 Top 5 공고를 실시간 추천하며, OpenAI LLM이 매칭 근거를 자연어로 설명해 사용자가 추천 이유를 즉시 확인할 수 있습니다. 오프라인 테스트에서 BGE-m3가 Jina-v3 대비 종합점수 +31점을 기록해 의미 기반 검색의 효과를 입증했습니다.",
+    "en": "NLP1 tackled information overload and semantic mismatch in the job market by crawling and cleaning ~5,000 dev, business and marketing postings and building a BGE-m3 + ChromaDB vector search pipeline. Hierarchical hard filters (experience, region, work type) and soft filters (qualifications, benefits) return the top 5 postings in real time, while an OpenAI LLM explains each match in natural language. In offline tests BGE-m3 beat Jina-v3 by 31 points on the composite score."
+  },
+  "tech": [
+    "BGE-m3",
+    "ChromaDB",
+    "OpenAI LLM",
+    "Python"
+  ],
+  "result": {
+    "ko": "BGE-m3가 Jina-v3 대비 +31점으로 의미 기반 검색의 효과를 입증했으며, HR 챗봇·커리어 플랫폼으로의 확장 가능성을 제시했습니다.",
+    "en": "BGE-m3 outscored Jina-v3 by +31, validating semantic search and pointing to HR chatbot and career-platform extensions."
+  },
+  "team": [
+    {
+      "name": "김은희",
+      "cohort": 12
+    },
+    {
+      "name": "추준식",
+      "cohort": 12
+    },
+    {
+      "name": "이승현",
+      "cohort": 13
+    },
+    {
+      "name": "이진우",
+      "cohort": 13
+    }
+  ]
+}

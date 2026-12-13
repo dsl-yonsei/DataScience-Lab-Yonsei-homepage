@@ -1,0 +1,50 @@
+{
+  "id": "e252-press",
+  "semester": "2025-2",
+  "order": 140,
+  "type": "eda",
+  "field": "nlp",
+  "awarded": false,
+  "thumb": "assets/projects/thumbs/e252-press.webp",
+  "file": null,
+  "title": {
+    "ko": "한국 언론의 정치 성향 분석: 후쿠시마 오염수 보도 분석을 중심으로",
+    "en": "Political Leanings of Korean Media: The Fukushima Wastewater Coverage"
+  },
+  "summary": {
+    "ko": "감성 분석·BERTopic·LLM 스탠스 분류로 12개 언론사를 보수·온건·중립·진보 군집으로 분류",
+    "en": "Sentiment, BERTopic and LLM stance classification cluster 12 outlets into conservative, moderate, neutral and progressive"
+  },
+  "overview": {
+    "ko": "문화미디어팀은 후쿠시마 오염수 방류 보도를 사례로 한국 주요 언론사의 정치 성향을 정량적으로 규명하기 위한 다단계 NLP 분석을 수행했습니다. BIG KINDS에서 수집한 12개 언론사의 기사 데이터에 감성 분석, BERTopic 기반 토픽 모델링, LLM을 활용한 스탠스 분류를 적용해 각 언론사의 입장과 감정 패턴을 추출했습니다. 스탠스 비율과 감성 PCA 구성값으로 계층적 군집화를 실시한 결과 보수·온건·중립·진보로 구분되는 네 개의 보도 군집이 도출되었고, 언론사별 보도 톤·감정 표현 방식·정책 및 외교 이슈에 대한 입장 차이를 명확히 확인했습니다.",
+    "en": "The culture/media team ran a multi-stage NLP analysis of Fukushima wastewater coverage to quantify the political leanings of major Korean outlets. Articles from 12 outlets collected via BIG KINDS were analyzed with sentiment analysis, BERTopic topic modeling and LLM stance classification; hierarchical clustering on stance ratios and sentiment PCA components produced four clear clusters — conservative, moderate, neutral and progressive — revealing distinct tones, emotional styles and positions on policy and diplomacy."
+  },
+  "tech": [
+    "BIG KINDS",
+    "BERTopic",
+    "LLM Stance Classification",
+    "Hierarchical Clustering"
+  ],
+  "result": {
+    "ko": "독자 편향성 완화와 균형 잡힌 뉴스 소비를 위한 데이터 기반 접근의 필요성을 제안했습니다.",
+    "en": "Argued for data-driven approaches to reduce reader bias and support balanced news consumption."
+  },
+  "team": [
+    {
+      "name": "이유주",
+      "cohort": 13
+    },
+    {
+      "name": "한연주",
+      "cohort": 13
+    },
+    {
+      "name": "구기현",
+      "cohort": 14
+    },
+    {
+      "name": "윤동영",
+      "cohort": 14
+    }
+  ]
+}

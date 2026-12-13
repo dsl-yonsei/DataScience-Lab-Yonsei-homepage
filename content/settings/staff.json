@@ -1,0 +1,318 @@
+{
+  "title": {
+    "ko": "운영진",
+    "en": "Leadership"
+  },
+  "intro": {
+    "ko": "2026학년도 2학기 Data Science Lab을 이끄는 15기 운영진입니다. 회장단과 학술부·운영부·홍보부가 세션 커리큘럼, 프로젝트, 기업 협력, 대외 소통을 나누어 맡고 있습니다.",
+    "en": "The 15th-cohort leadership team running Data Science Lab in Fall 2026. The executives and the Academic, Operations and PR teams share responsibility for curriculum, projects, corporate partnerships and communications."
+  },
+  "term": {
+    "ko": "2026-2 · 15기 운영진",
+    "en": "Fall 2026 · 15th Cohort"
+  },
+  "projectsLabel": {
+    "ko": "DSL 프로젝트",
+    "en": "DSL projects"
+  },
+  "note": {
+    "ko": "운영진에게 연락하시려면 학회 공식 이메일로 문의해 주세요.",
+    "en": "To reach the leadership team, please write to the official DSL email."
+  },
+  "groups": [
+    {
+      "id": "exec",
+      "title": {
+        "ko": "회장단",
+        "en": "Executives"
+      },
+      "featured": true,
+      "desc": {
+        "ko": "학회 운영 전반을 총괄하고, 지도교수님·기업 파트너와의 소통을 담당합니다.",
+        "en": "Oversees the society and represents DSL to the advisor and corporate partners."
+      }
+    },
+    {
+      "id": "academic",
+      "title": {
+        "ko": "학술부",
+        "en": "Academic Team"
+      },
+      "desc": {
+        "ko": "세션 커리큘럼과 스터디를 설계하고, 프로젝트 방향과 품질을 함께 관리합니다.",
+        "en": "Designs the session curriculum and studies, and guides project direction and quality."
+      }
+    },
+    {
+      "id": "pr",
+      "title": {
+        "ko": "홍보부",
+        "en": "PR Team"
+      },
+      "desc": {
+        "ko": "모집 홍보와 SNS·홈페이지 등 대외 채널을 운영하고 학회 활동을 기록합니다.",
+        "en": "Handles recruiting campaigns, social and web channels, and documents DSL activities."
+      }
+    },
+    {
+      "id": "ops",
+      "title": {
+        "ko": "운영부",
+        "en": "Operations Team"
+      },
+      "desc": {
+        "ko": "정기 세션·행사 운영, 일정과 예산, 학회 내부 인프라를 관리합니다.",
+        "en": "Runs sessions and events, and manages schedules, budget and internal infrastructure."
+      }
+    }
+  ],
+  "people": [
+    {
+      "id": "kim-jaehyun",
+      "dept": "exec",
+      "cohort": 15,
+      "name": {
+        "ko": "김재현",
+        "en": "Jaehyun Kim"
+      },
+      "role": {
+        "ko": "회장",
+        "en": "President"
+      },
+      "major": {
+        "ko": "컴퓨터과학과 22",
+        "en": "Computer Science ’22"
+      },
+      "tagline": {
+        "ko": "DSL을 최고의 학회로",
+        "en": "Making DSL the best society there is"
+      },
+      "highlights": [
+        {
+          "ko": "연세대학교 CIPLAB 학부연구생 · 2026.09 ~ 현재",
+          "en": "Undergraduate researcher, Yonsei CIPLAB · Sep 2026 – present"
+        },
+        {
+          "ko": "Popupstudio AI Engineer · 2026.07 ~ 2026.08",
+          "en": "AI Engineer, Popupstudio · Jul – Aug 2026"
+        },
+        {
+          "ko": "연세대학교 동문회 앱 개발 산학협력 프로젝트 — Product Manager · Frontend Developer · 2024.01 ~ 2024.04",
+          "en": "Yonsei alumni-association app, industry-academia project — Product Manager & Frontend Developer · Jan – Apr 2024"
+        },
+        {
+          "ko": "제1회 연세 GenAI 경진대회 금상 (Team Leader) · 2023.09 ~ 2023.10",
+          "en": "Gold Prize, 1st Yonsei GenAI Competition (Team Leader) · Sep – Oct 2023"
+        }
+      ],
+      "projects": [
+        "heart-cvgnal",
+        "eda-economy"
+      ],
+      "photo": "assets/people/kim-jaehyun.jpg"
+    },
+    {
+      "id": "lee-jiwon",
+      "dept": "exec",
+      "cohort": 15,
+      "name": {
+        "ko": "이지원",
+        "en": "Jiwon Lee"
+      },
+      "role": {
+        "ko": "부회장",
+        "en": "Vice President"
+      },
+      "major": {
+        "ko": "응용통계학과 23",
+        "en": "Applied Statistics ’23"
+      },
+      "tagline": {
+        "ko": "함께 배우고 도전하며 성장할 수 있는 학회를 만들기 위해 최선을 다하겠습니다.",
+        "en": "I’ll do my best to build a society where we learn, take on challenges, and grow together."
+      },
+      "highlights": [
+        {
+          "ko": "2026 AI 기반 민원 서비스 혁신 시나리오 및 개발 방법 공모전 우수상 — 통합 RAG 기반 민원 AI 에이전트 ‘IRMA’ 개발",
+          "en": "Excellence Award, 2026 AI-based Civil Service Innovation Competition — built ‘IRMA’, a RAG-based civil-complaint AI agent"
+        },
+        {
+          "ko": "DSL 기업연계 프로젝트 — Diffusion Model 기반 개인 맞춤형 시술 결과 이미지 생성 모델 개발 (지도: 박태영 교수)",
+          "en": "DSL industry project — diffusion-based personalized cosmetic-procedure outcome image generation (Advisor: Prof. Taeyoung Park)"
+        },
+        {
+          "ko": "Data Mining Lab 학부인턴 — 머신러닝·딥러닝 이론 및 데이터 분석 학습 (지도: 김현중 교수)",
+          "en": "Undergraduate intern, Data Mining Lab — ML/DL theory and data analysis (Advisor: Prof. Hyunjoong Kim)"
+        }
+      ],
+      "projects": [
+        "eda-education",
+        "irma-agent"
+      ],
+      "photo": "assets/people/lee-jiwon.jpg"
+    },
+    {
+      "id": "hyun-seungwon",
+      "dept": "academic",
+      "cohort": 15,
+      "name": {
+        "ko": "현승원",
+        "en": "Seungwon Hyun"
+      },
+      "role": {
+        "ko": "학술부",
+        "en": "Academic Team"
+      },
+      "major": {
+        "ko": "응용통계학과 22",
+        "en": "Applied Statistics ’22"
+      },
+      "tagline": {
+        "ko": "모두가 쉽게 참여하고 함께 성장하는 DSL을 만들겠습니다",
+        "en": "Building a DSL where everyone can easily take part and grow together"
+      },
+      "highlights": [
+        {
+          "ko": "DSL 기업연계 프로젝트 — Diffusion 기반 개인 맞춤형 시술 결과 이미지 생성 모델 개발 (지도: 박태영 교수)",
+          "en": "DSL corporate project — diffusion-based personalized treatment-outcome image generation (Advisor: Prof. Taeyoung Park)"
+        }
+      ],
+      "projects": [
+        "igoda",
+        "eda-media"
+      ],
+      "photo": "assets/people/hyun-seungwon.jpg"
+    },
+    {
+      "id": "lee-eunmin",
+      "dept": "academic",
+      "cohort": 15,
+      "name": {
+        "ko": "이은민",
+        "en": "Eunmin Lee"
+      },
+      "role": {
+        "ko": "학술부",
+        "en": "Academic Team"
+      },
+      "major": {
+        "ko": "IT융합공학과 23",
+        "en": "IT Convergence Engineering ’23"
+      },
+      "tagline": null,
+      "highlights": [
+        {
+          "ko": "(현) 연세대학교 Multimedia Computing & Machine Learning Lab 학부연구생 — AIGI Detection (지도: 이종석 교수)",
+          "en": "Undergraduate researcher, Yonsei MCML Lab — AI-generated image detection (Advisor: Prof. Jong-Seok Lee)"
+        },
+        {
+          "ko": "(전) 연세대학교 Medical AI Lab 학부연구생 — Diffusion 기반 의료영상 생성 연구 (지도: 백종덕 교수)",
+          "en": "Former undergraduate researcher, Yonsei Medical AI Lab — diffusion-based medical image synthesis (Advisor: Prof. Jongduk Baek)"
+        },
+        {
+          "ko": "2026 CT Meeting 국제학회 논문 발표 (SynthCaries, 공동 제1저자)",
+          "en": "Co-first author, SynthCaries — presented at CT Meeting 2026"
+        },
+        {
+          "ko": "KAIST Development Camp 수료 (앱·웹 개발)",
+          "en": "KAIST Development Camp (app & web development)"
+        }
+      ],
+      "projects": [
+        "chim-avatar",
+        "eda-media"
+      ],
+      "photo": null
+    },
+    {
+      "id": "ahn-jaemin",
+      "dept": "academic",
+      "cohort": 15,
+      "name": {
+        "ko": "안재민",
+        "en": "Jaemin Ahn"
+      },
+      "role": {
+        "ko": "학술부",
+        "en": "Academic Team"
+      },
+      "major": {
+        "ko": "인공지능학과 22",
+        "en": "Artificial Intelligence ’22"
+      },
+      "tagline": null,
+      "highlights": [
+        {
+          "ko": "책이음 AI 활용 아이디어 공모전 장려상",
+          "en": "Encouragement Award, Chaek-i-eum AI Idea Competition"
+        },
+        {
+          "ko": "(현) 한화생명 미래금융인재 공모전 본선 진출",
+          "en": "Finalist, Hanwha Life Future Finance Talent Competition"
+        }
+      ],
+      "projects": [
+        "igoda",
+        "eda-economy"
+      ],
+      "photo": null
+    },
+    {
+      "id": "cho-yubin",
+      "dept": "ops",
+      "cohort": 15,
+      "name": {
+        "ko": "조유빈",
+        "en": "Yubin Cho"
+      },
+      "role": {
+        "ko": "운영부장",
+        "en": "Head of Operations"
+      },
+      "major": {
+        "ko": "응용통계학과 24",
+        "en": "Applied Statistics ’24"
+      },
+      "tagline": null,
+      "highlights": [],
+      "projects": [
+        "attention-explainable",
+        "eda-media"
+      ],
+      "photo": null
+    },
+    {
+      "id": "park-sungha",
+      "dept": "pr",
+      "cohort": 15,
+      "name": {
+        "ko": "박성하",
+        "en": "Sungha Park"
+      },
+      "role": {
+        "ko": "홍보부장",
+        "en": "Head of PR"
+      },
+      "major": {
+        "ko": "응용통계학과 22",
+        "en": "Applied Statistics ’22"
+      },
+      "tagline": null,
+      "highlights": [
+        {
+          "ko": "(현) DSL 기업연계 프로젝트 — LLM GEO 서비스 개발 (지도: 박태영 교수)",
+          "en": "DSL corporate project — LLM GEO service development (Advisor: Prof. Taeyoung Park)"
+        },
+        {
+          "ko": "2026 AI Rookie 본선 진출 (진행 중)",
+          "en": "Finalist, 2026 AI Rookie (ongoing)"
+        }
+      ],
+      "projects": [
+        "heart-cvgnal",
+        "eda-education"
+      ],
+      "photo": null
+    }
+  ]
+}

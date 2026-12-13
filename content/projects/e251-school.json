@@ -1,0 +1,50 @@
+{
+  "id": "e251-school",
+  "semester": "2025-1",
+  "order": 140,
+  "type": "eda",
+  "field": "da",
+  "awarded": false,
+  "thumb": "assets/projects/thumbs/e251-school.webp",
+  "file": null,
+  "title": {
+    "ko": "학령인구 감소에 따른 폐교 위험 학교 예측 프로젝트",
+    "en": "Predicting Schools at Risk of Closure amid Declining Enrollment"
+  },
+  "summary": {
+    "ko": "학교 위치·입학생·출생아 데이터로 초·중·고·대학의 폐교 위험을 예측하고 지역 격차를 분석",
+    "en": "Forecasting closure risk for schools and universities from location, enrollment and birth data"
+  },
+  "overview": {
+    "ko": "교육팀은 출산율 저하로 인한 학령인구 감소 문제를 바탕으로 초·중·고·대학교의 폐교 위험을 예측하기 위해 다양한 교육 및 인구 통계 데이터를 분석했습니다. 학교 위치, 입학생 수, 출생아 수 등의 정보를 종합해 향후 수십 년 내 폐교 가능성이 높은 학교들을 예측하고, 수도권과 비수도권 간 대학 입학생 격차의 심화도 함께 분석했습니다.",
+    "en": "The education team analyzed education and demographic data to predict which elementary, secondary and tertiary schools face closure as the school-age population shrinks. Combining school locations, enrollment and birth counts, it forecast schools likely to close within decades and examined the widening enrollment gap between the capital region and other areas."
+  },
+  "tech": [
+    "Demographic Data",
+    "Prediction",
+    "EDA",
+    "Python"
+  ],
+  "result": {
+    "ko": "데이터 기반 교육 정책 수립과 지역별 맞춤형 대응 전략 마련에 실질적인 인사이트를 제공했습니다.",
+    "en": "Provided practical insights for data-driven education policy and region-specific responses."
+  },
+  "team": [
+    {
+      "name": "전종욱",
+      "cohort": 12
+    },
+    {
+      "name": "조정흠",
+      "cohort": 12
+    },
+    {
+      "name": "양재화",
+      "cohort": 13
+    },
+    {
+      "name": "이진우",
+      "cohort": 13
+    }
+  ]
+}

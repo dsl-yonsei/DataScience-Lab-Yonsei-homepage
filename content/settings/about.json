@@ -1,0 +1,80 @@
+{
+  "title": {
+    "ko": "학회 소개",
+    "en": "About DSL"
+  },
+  "mission": {
+    "ko": "“열정적인 사람들이 모여, 경쟁력 있는 Data Scientist가 되고자 함께 공부하는 배움의 플랫폼”",
+    "en": "“A learning platform where passionate people study together to become competitive data scientists”"
+  },
+  "missionDesc": {
+    "ko": "DSL은 2019년 1월, 통계와 데이터 사이언스를 공부하는 학생들이 모여 설립한 학회입니다. 연세대학교 응용통계학과 및 일반대학원 통계데이터사이언스학과 박태영 교수님의 지도 아래, 데이터로부터 가치를 창출하고 의사 결정을 내리는 전반적인 과정에 대해 고민할 수 있는 다양한 활동을 진행하고 있습니다.",
+    "en": "Founded in January 2019 by students of statistics and data science, DSL operates under the guidance of Professor Taeyoung Park (Applied Statistics / Graduate School of Statistics & Data Science). We explore the full process of creating value and making decisions from data."
+  },
+  "values": [
+    {
+      "title": {
+        "ko": "Platform",
+        "en": "Platform"
+      },
+      "desc": {
+        "ko": "“DSL은 학회원들의 성장을 돕는 배움의 플랫폼입니다.” — mission",
+        "en": "“DSL is a learning platform that helps members grow.” — mission"
+      }
+    },
+    {
+      "title": {
+        "ko": "Competitiveness",
+        "en": "Competitiveness"
+      },
+      "desc": {
+        "ko": "“DSL은 경쟁력 있는 Data Scientist가 되는 것을 목표로 합니다.” — vision",
+        "en": "“DSL aims to develop competitive data scientists.” — vision"
+      }
+    },
+    {
+      "title": {
+        "ko": "Passion",
+        "en": "Passion"
+      },
+      "desc": {
+        "ko": "“DSL에서 열정적인 사람들과 함께하세요.” — value",
+        "en": "“Join passionate people at DSL.” — value"
+      }
+    }
+  ],
+  "historyTitle": {
+    "ko": "Why DSL?",
+    "en": "Why DSL?"
+  },
+  "history": [
+    {
+      "year": "개편",
+      "text": {
+        "ko": "언제나 새롭고 유용한 기술을 받아들일 수 있도록 매학기 커리큘럼을 개편합니다.",
+        "en": "The curriculum is revised every semester to embrace new, useful technologies."
+      }
+    },
+    {
+      "year": "기본기",
+      "text": {
+        "ko": "변하지 않는 원리와 이론을 갖출 수 있도록 수학·통계학·프로그래밍의 기본기를 탄탄히 다집니다.",
+        "en": "We build solid fundamentals in math, statistics and programming — the principles that don’t change."
+      }
+    },
+    {
+      "year": "실전",
+      "text": {
+        "ko": "모델링·산학협력 프로젝트로 현업 데이터와 최신 모델을 다루며 실전 역량과 협업·교류를 키웁니다.",
+        "en": "Modeling and industry projects build real-world skills with production data and state-of-the-art models."
+      }
+    },
+    {
+      "year": "첫걸음",
+      "text": {
+        "ko": "DSL은 데이터 사이언티스트가 되기 위한 최고의 첫걸음이라 자부합니다.",
+        "en": "We believe DSL is the best first step toward becoming a data scientist."
+      }
+    }
+  ]
+}

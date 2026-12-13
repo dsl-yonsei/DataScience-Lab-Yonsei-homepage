@@ -1,0 +1,180 @@
+{
+  "title": {
+    "ko": "활동",
+    "en": "Activities"
+  },
+  "intro": {
+    "ko": "Data Science Lab에서는 정규 세션, 프로젝트, 스터디·세미나 등 다양한 활동이 진행됩니다.",
+    "en": "DSL runs regular sessions, projects, and studies & seminars."
+  },
+  "tracks": [
+    {
+      "name": {
+        "ko": "정규 세션",
+        "en": "Regular Sessions"
+      },
+      "badge": {
+        "ko": "Part 1–3",
+        "en": "Part 1–3"
+      },
+      "desc": {
+        "ko": "Machine Learning의 기초부터 최신 AI 주제까지 폭넓게 다루며, 이론 학습과 실습을 병행해 배운 내용을 실제 문제에 적용합니다.",
+        "en": "From ML fundamentals to the latest AI topics — theory and hands-on practice applied to real problems."
+      },
+      "items": [
+        {
+          "ko": "Part 1: Machine Learning — Math for ML · Supervised · Unsupervised",
+          "en": "Part 1: Machine Learning — Math for ML · Supervised · Unsupervised"
+        },
+        {
+          "ko": "Part 2: Deep Learning — Intro to DL · CNN · Transformer · LLM Basic",
+          "en": "Part 2: Deep Learning — Intro to DL · CNN · Transformer · LLM Basic"
+        },
+        {
+          "ko": "Part 3: Advanced Topics — GM + AE · GAN & Diffusion · LLM Advanced · AI Agent",
+          "en": "Part 3: Advanced Topics — GM + AE · GAN & Diffusion · LLM Advanced · AI Agent"
+        },
+        {
+          "ko": "이론 학습 + 실습 병행",
+          "en": "Theory + hands-on practice"
+        }
+      ]
+    },
+    {
+      "name": {
+        "ko": "프로젝트",
+        "en": "Projects"
+      },
+      "badge": {
+        "ko": "3종",
+        "en": "3 types"
+      },
+      "desc": {
+        "ko": "EDA·모델링·기업연계 프로젝트를 통해 문제 정의부터 인사이트 도출까지 Data Science의 모든 과정을 경험합니다.",
+        "en": "EDA, modeling, and industry projects — the full data science process from framing to insight."
+      },
+      "items": [
+        {
+          "ko": "EDA 프로젝트 — 전처리·시각화·통계 분석으로 인사이트 도출",
+          "en": "EDA — preprocessing, visualization & statistical analysis for insights"
+        },
+        {
+          "ko": "모델링 프로젝트 — 주제 발굴부터 모델 구현까지 전 과정 수행",
+          "en": "Modeling — end-to-end, from topic discovery to model implementation"
+        },
+        {
+          "ko": "기업연계 프로젝트 — 기업과 함께 실무 문제 해결",
+          "en": "Industry — solving real business problems with partner companies"
+        }
+      ]
+    },
+    {
+      "name": {
+        "ko": "스터디 & 세미나",
+        "en": "Studies & Seminars"
+      },
+      "badge": {
+        "ko": "연중",
+        "en": "Year-round"
+      },
+      "desc": {
+        "ko": "활동 기수와 이전 기수가 함께 세부 분야를 심도 있게 공부할 수 있도록 스터디와 세미나, 알럼나이 강연을 진행합니다.",
+        "en": "Current and past cohorts study specialized topics in depth — studies, seminars, and alumni talks."
+      },
+      "items": [
+        {
+          "ko": "딥러닝 기초 스터디 — 세션 복습 · 핵심 논문 리뷰 + 코드 구현",
+          "en": "DL basics study — session review, paper reviews & code"
+        },
+        {
+          "ko": "심화 스터디 — CV · NLP · RecSys · RL · 시계열 · GNN · RAG 등",
+          "en": "Advanced study — CV, NLP, RecSys, RL, time series, GNN, RAG"
+        },
+        {
+          "ko": "DSL Tutorial — GitHub · 크롤링 등 프로젝트 필수 툴 실습",
+          "en": "DSL Tutorial — hands-on project tools (GitHub, crawling)"
+        },
+        {
+          "ko": "DSL Preview — ML·DL·생성형 AI 개념 브릿지 세미나",
+          "en": "DSL Preview — bridge seminar on ML/DL/GenAI concepts"
+        }
+      ]
+    }
+  ],
+  "rhythmTitle": {
+    "ko": "한 학기의 흐름",
+    "en": "A semester at DSL"
+  },
+  "rhythm": [
+    {
+      "period": {
+        "ko": "학기 시작",
+        "en": "Kick-off"
+      },
+      "title": {
+        "ko": "OT · DSL Tutorial",
+        "en": "Orientation · DSL Tutorial"
+      },
+      "text": {
+        "ko": "커리큘럼과 팀을 배정받고, GitHub·크롤링 등 프로젝트 필수 툴을 먼저 익힙니다.",
+        "en": "Get your curriculum and team, and pick up the essential project tools (GitHub, crawling)."
+      }
+    },
+    {
+      "period": {
+        "ko": "학기 초",
+        "en": "Early semester"
+      },
+      "title": {
+        "ko": "세션 Part 1 · EDA 프로젝트",
+        "en": "Sessions Part 1 · EDA project"
+      },
+      "text": {
+        "ko": "Machine Learning 기초 세션과 함께 데이터 탐색·시각화 중심의 EDA 프로젝트를 진행합니다.",
+        "en": "ML fundamentals alongside an exploration-and-visualization EDA project."
+      }
+    },
+    {
+      "period": {
+        "ko": "학기 중",
+        "en": "Mid semester"
+      },
+      "title": {
+        "ko": "세션 Part 2 · 모델링 프로젝트",
+        "en": "Sessions Part 2 · Modeling project"
+      },
+      "text": {
+        "ko": "Deep Learning 세션으로 넘어가며, 문제 정의부터 모델 구현·발표까지 완주하는 모델링 프로젝트를 수행합니다.",
+        "en": "Move into deep learning, and complete a modeling project from problem framing to presentation."
+      }
+    },
+    {
+      "period": {
+        "ko": "학기 말",
+        "en": "Late semester"
+      },
+      "title": {
+        "ko": "세션 Part 3 · 기업연계 프로젝트",
+        "en": "Sessions Part 3 · Industry project"
+      },
+      "text": {
+        "ko": "Advanced Topics 세션과 함께 기업 파트너의 실제 데이터로 문제를 해결하고 최종 발표합니다.",
+        "en": "Advanced topics, plus a project on a partner company’s real data with a final presentation."
+      }
+    },
+    {
+      "period": {
+        "ko": "방학 · 연말",
+        "en": "Break · Year-end"
+      },
+      "title": {
+        "ko": "심화 스터디 · 공모전 · 알럼나이 나잇",
+        "en": "Advanced studies · Competitions · Alumni night"
+      },
+      "text": {
+        "ko": "CV·NLP·RecSys 등 심화 스터디와 공모전에 참여하고, 연말에는 알럼나이와 함께하는 개더링 나잇을 엽니다.",
+        "en": "Advanced study groups and competitions, and a year-end gathering night with alumni."
+      }
+    }
+  ]
+}

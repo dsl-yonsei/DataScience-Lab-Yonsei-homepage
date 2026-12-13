@@ -1,0 +1,51 @@
+{
+  "id": "m252-face",
+  "semester": "2025-2",
+  "order": 70,
+  "type": "modeling",
+  "field": "cv",
+  "awarded": false,
+  "thumb": "assets/projects/thumbs/m252-face.webp",
+  "file": null,
+  "title": {
+    "ko": "관상가 양반~ 이 자가 내 운명의 상대인가?",
+    "en": "Face Reader: Ideal-Type Generation & Physiognomy"
+  },
+  "summary": {
+    "ko": "취향 학습 기반 이상형 생성과 얼굴 랜드마크 기반 관상 해석을 한 파이프라인으로 통합",
+    "en": "One pipeline for preference-learned ideal-type generation and landmark-based face reading"
+  },
+  "overview": {
+    "ko": "CV팀은 사용자의 얼굴 사진을 기반으로 개인 취향을 반영한 ‘이상형 생성’과 얼굴 특징에 기반한 ‘관상 해석’을 하나의 파이프라인으로 통합한 얼굴 분석 모델을 구축했습니다. ArcFace 임베딩과 FAISS로 얼굴 데이터를 정제하고, 월드컵 방식 선호 학습으로 사용자 취향 벡터를 생성한 뒤 SDXL·IP-Adapter로 선호도가 반영된 이상형 이미지를 생성했습니다. 동시에 MediaPipe FaceMesh로 478개 얼굴 랜드마크를 추출해 눈·코·입·광대 등의 형태적 지표를 산출하고, 이를 관상 백과와 연결해 자동 해석 문장을 생성했습니다. 전체 과정은 Python·ComfyUI 기반으로 자동화되었습니다.",
+    "en": "The CV team unified preference-aware “ideal type” generation and feature-based physiognomy in one face-analysis pipeline. ArcFace embeddings and FAISS clean the face data, a tournament-style preference game learns a taste vector, and SDXL with IP-Adapter generates an ideal-type image reflecting it. In parallel, MediaPipe FaceMesh extracts 478 landmarks to compute shape metrics for eyes, nose, mouth and cheekbones, which are mapped to a physiognomy reference to produce automatic readings. The whole flow is automated in Python and ComfyUI."
+  },
+  "tech": [
+    "ArcFace",
+    "FAISS",
+    "SDXL · IP-Adapter",
+    "MediaPipe FaceMesh",
+    "ComfyUI"
+  ],
+  "result": {
+    "ko": "사진 한 장으로 개인 취향 기반 이상형 이미지와 얼굴 특징 분석 결과를 함께 제공하는 시스템을 완성했습니다.",
+    "en": "Delivers a preference-based ideal-type image and a facial-feature reading from a single photo."
+  },
+  "team": [
+    {
+      "name": "백승이",
+      "cohort": 13
+    },
+    {
+      "name": "강승우",
+      "cohort": 13
+    },
+    {
+      "name": "신태희",
+      "cohort": 14
+    },
+    {
+      "name": "윤동영",
+      "cohort": 14
+    }
+  ]
+}

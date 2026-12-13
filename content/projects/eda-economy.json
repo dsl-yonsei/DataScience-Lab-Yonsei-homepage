@@ -1,0 +1,54 @@
+{
+  "id": "eda-economy",
+  "semester": "2026-1",
+  "order": 130,
+  "type": "eda",
+  "field": "ts",
+  "awarded": false,
+  "thumb": "assets/projects/thumbs/eda-economy.webp",
+  "file": null,
+  "title": {
+    "ko": "당신은 환율이 올라서 무서우신가요?",
+    "en": "Are You Afraid of the Rising Exchange Rate?"
+  },
+  "summary": {
+    "ko": "한국 외환시장에 특화된 ‘환율 공포지수(FXFI)’를 설계하고 실제 환율과의 동학적 상관관계를 분석",
+    "en": "Designing a Korea-specific FX Fear Index (FXFI) and analyzing its dynamic relationship with the won–dollar rate"
+  },
+  "overview": {
+    "ko": "경제팀은 원/달러 환율이 이례적으로 급등하고 변동성이 커지는 국면에서, 전통적인 거시 경제 변수만으로는 설명하기 어려운 ‘시장 내부의 심리 상태’를 수치화해 환율을 분석했습니다. 한미 금리차나 경상수지 등은 환율의 장기 추세는 설명하지만 단기적인 쏠림이나 특정 시점의 공포 증폭을 포착하는 데 한계가 있었기에, CNN 공포탐욕지수와 암호화폐 공포지수에서 착안해 한국 CDS 프리미엄, 네이버·구글의 ‘달러’·‘원달러’ 검색량, Risk Reversal 세 변수를 합산한 ‘환율 공포지수(FXFI)’를 설계했습니다. 분석 결과 환율과 FXFI는 전반적으로 비례하는 경향을 보였고, FXFI는 1~4일 이내 환율 변동에 대한 부분적 선행 정보성을 가졌으나 환율 변동이 공포지수에 반영되는 후행적 성격이 더 강하게 나타났습니다. 공포지수로 설명되지 않는 환율 이동은 잔차분석을 통해 자본유입, 경상수지 등 거시 지표로 설명할 수 있었습니다.",
+    "en": "Amid an unusual surge and heightened volatility in the won–dollar rate, the economics team quantified “market sentiment” that traditional macro variables cannot explain. Since rate differentials and the current account explain long-run trends but miss short-term herding and fear spikes, the team designed an FX Fear Index (FXFI) — inspired by CNN’s Fear & Greed and the crypto fear index — combining Korea CDS premiums, Naver/Google search volume for “dollar”/“won-dollar,” and risk reversals. FXFI moved broadly in step with the exchange rate and carried partial leading information over 1–4 days, though its lagging response to rate moves was stronger. Residual analysis attributed the remaining moves to macro indicators such as capital flows and the current account."
+  },
+  "tech": [
+    "Python",
+    "FXFI 지수 설계",
+    "CDS · 검색량 · Risk Reversal",
+    "잔차분석"
+  ],
+  "result": {
+    "ko": "FXFI가 환율 변동의 보조적 상태 지표로서 유의미함을 입증했습니다.",
+    "en": "Validated FXFI as a meaningful auxiliary state indicator for exchange-rate movements."
+  },
+  "team": [
+    {
+      "name": "박창용",
+      "cohort": 14
+    },
+    {
+      "name": "고서연",
+      "cohort": 14
+    },
+    {
+      "name": "어희정",
+      "cohort": 14
+    },
+    {
+      "name": "김재현",
+      "cohort": 15
+    },
+    {
+      "name": "안재민",
+      "cohort": 15
+    }
+  ]
+}

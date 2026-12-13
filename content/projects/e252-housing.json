@@ -1,0 +1,54 @@
+{
+  "id": "e252-housing",
+  "semester": "2025-2",
+  "order": 110,
+  "type": "eda",
+  "field": "da",
+  "awarded": false,
+  "thumb": "assets/projects/thumbs/e252-housing.webp",
+  "file": null,
+  "title": {
+    "ko": "25.6.27 대책의 단기 정책효과와 18.9.13 대책의 장단기 정책효과 분석",
+    "en": "Short- and Long-Run Effects of the 6.27 (2025) and 9.13 (2018) Housing Policies"
+  },
+  "summary": {
+    "ko": "여론 감성 분석·패널 회귀(DiD+FE)·클러스터링으로 부동산 대책의 실질 효과를 다각도로 검증",
+    "en": "Sentiment analysis, DiD panel regression and clustering to test real-estate policy effects"
+  },
+  "overview": {
+    "ko": "도시환경팀은 2025.6.27 대책의 단기 효과와 2018.9.13 대책의 장·단기 영향을 비교하기 위해 뉴스·댓글 감성 분석, 패널 회귀(DiD+FE), 클러스터링, 주담대 영향 분석을 종합적으로 수행했습니다. 네이버 뉴스·YouTube 댓글 분석에서는 6.27 대책 직후 뉴스량이 크게 늘고 “대출·규제” 키워드가 두드러졌으며 과거 대비 부정 여론은 상대적으로 완화된 것으로 나타났습니다. KOSIS·부동산원 데이터 기반 패널 회귀에서는 9.13 대책이 매매가격지수에 유의한 효과를 보였고 선형추세항으로 평행추세 위반 가능성을 보정했습니다. K-Means 클러스터링에서는 규제지역의 단기 효과와 비규제지역 일부의 풍선효과가 확인되었으며, 주담대 부채·자산 분석에서는 정책 충격이 중하위 소득층에 더 크게 작용하는 것으로 나타났습니다.",
+    "en": "The urban-environment team compared the short-run effect of the June 27, 2025 measures with the short- and long-run effects of the September 13, 2018 measures using news/comment sentiment, DiD panel regression with fixed effects, clustering and mortgage-impact analysis. News volume spiked after 6.27 with “loan/regulation” keywords and relatively softer negative sentiment; panel regression on KOSIS and REB data showed 9.13 significantly affected the sales price index, with a pre-trend term correcting parallel-trend violations; K-Means revealed short-run effects in regulated areas and balloon effects in some unregulated ones; and mortgage analysis showed the policy shock hit lower-middle-income households hardest."
+  },
+  "tech": [
+    "Sentiment Analysis",
+    "DiD + Fixed Effects",
+    "K-Means",
+    "KOSIS · 부동산원"
+  ],
+  "result": {
+    "ko": "다양한 데이터를 결합해 부동산 정책의 실질 효과를 다각도로 검증하고 지역별 정책 파급력에 대한 전망을 제시했습니다.",
+    "en": "Validated real-estate policy effects from multiple angles and projected regional policy spillovers."
+  },
+  "team": [
+    {
+      "name": "곽도윤",
+      "cohort": 13
+    },
+    {
+      "name": "백승이",
+      "cohort": 13
+    },
+    {
+      "name": "조지성",
+      "cohort": 13
+    },
+    {
+      "name": "어희정",
+      "cohort": 14
+    },
+    {
+      "name": "이재원",
+      "cohort": 14
+    }
+  ]
+}

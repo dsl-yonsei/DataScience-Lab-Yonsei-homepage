@@ -1,0 +1,50 @@
+{
+  "id": "m251-scope",
+  "semester": "2025-1",
+  "order": 10,
+  "type": "modeling",
+  "field": "cv",
+  "awarded": false,
+  "thumb": "assets/projects/thumbs/m251-scope.webp",
+  "file": null,
+  "title": {
+    "ko": "SCOPE: Slice Consistent Diffusion Model for Amyloid PET Scan Time Reduction",
+    "en": "SCOPE: Slice-Consistent Diffusion for Amyloid PET Scan Time Reduction"
+  },
+  "summary": {
+    "ko": "4분 촬영 PET 영상을 20분 촬영 수준으로 복원하는 슬라이스 일관 확산 모델",
+    "en": "A slice-consistent diffusion model restoring 4-minute PET scans to 20-minute quality"
+  },
+  "overview": {
+    "ko": "CV팀은 PET 영상 촬영 과정에서 환자의 불편과 움직임으로 인한 영상 품질 저하 문제를 해결하기 위해 ADNI Amyloid PET 영상을 활용해 Slice Consistent Diffusion Model을 구현했습니다. 4분만 촬영된 PET 영상으로 전체 시간(20분) 촬영 수준의 품질을 복원하는 것을 목표로, 영상의 위치와 크기를 표준화하는 전처리를 수행하고 2D Brownian Bridge Diffusion Model(BBDM)에 Style Key Conditioning(SKC)과 Inter-Slice Trajectory Alignment(ISTA) 기법을 적용해 slice 간 일관성을 유지했습니다. Diffusion 기반 모델은 기존 GAN 대비 우수한 성능(NRMSE 0.042, SSIM > 0.9)을 보였습니다.",
+    "en": "The CV team built a slice-consistent diffusion model on ADNI amyloid PET scans to counter quality loss from patient discomfort and motion, aiming to restore 4-minute acquisitions to full 20-minute quality. After standardizing image position and scale, a 2D Brownian Bridge Diffusion Model was augmented with Style Key Conditioning and Inter-Slice Trajectory Alignment to keep slices consistent. The diffusion model outperformed GAN baselines (NRMSE 0.042, SSIM > 0.9)."
+  },
+  "tech": [
+    "BBDM",
+    "Style Key Conditioning",
+    "ISTA",
+    "ADNI PET"
+  ],
+  "result": {
+    "ko": "NRMSE 0.042 · SSIM > 0.9로 GAN 대비 우수한 복원 성능을 달성하고, 고품질 영상을 통한 알츠하이머 진단 정확도 향상 가능성을 입증했습니다.",
+    "en": "Achieved NRMSE 0.042 and SSIM > 0.9, beating GANs and showing potential to improve Alzheimer’s diagnosis."
+  },
+  "team": [
+    {
+      "name": "이정우",
+      "cohort": 12
+    },
+    {
+      "name": "신영군",
+      "cohort": 12
+    },
+    {
+      "name": "서승범",
+      "cohort": 13
+    },
+    {
+      "name": "송채은",
+      "cohort": 13
+    }
+  ]
+}

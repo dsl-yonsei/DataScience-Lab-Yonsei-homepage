@@ -1,0 +1,53 @@
+{
+  "id": "eda-semiconductor",
+  "semester": "2026-1",
+  "order": 90,
+  "type": "eda",
+  "field": "da",
+  "awarded": false,
+  "thumb": "assets/projects/thumbs/eda-semiconductor.webp",
+  "file": null,
+  "title": {
+    "ko": "Factors Influencing Lithography Mask Optimization",
+    "en": "Factors Influencing Lithography Mask Optimization"
+  },
+  "summary": {
+    "ko": "LithoBench 데이터로 계산 리소그래피 공정의 오차 전파와 기하학적 복잡성을 분석",
+    "en": "Analyzing error propagation and geometric complexity in computational lithography with LithoBench"
+  },
+  "overview": {
+    "ko": "반도체팀은 LithoBench 데이터셋을 기반으로 계산 리소그래피 공정에서의 오차 전파와 기하학적 복잡성을 분석하는 탐색적 데이터 분석을 수행했습니다. Target, pixelILT, litho, resist, printed 단계 데이터를 활용해 단계별 오차 기여도를 정량화하고, 패턴 특성과 최종 인쇄 성능 간의 관계를 분석했습니다. 그 결과 Target에서 PixelILT로 넘어가는 단계에서 오차 발생 비중이 가장 크다는 점을 확인했으며, Metal 계열은 형상 복잡도와 CD의 복합적 영향이, Via 계열은 Spacing 요인이 주요 성능 결정 요인으로 작용함을 확인했습니다. 합성 데이터와 실제 데이터를 비교한 결과 기하학적 복잡도가 높을수록 printed 성능이 저하되는 경향이 나타났으며, FFT 기반 분석이 이러한 복잡성 정량화에 효과적임을 보였습니다.",
+    "en": "The semiconductor team ran an exploratory analysis of error propagation and geometric complexity in computational lithography using the LithoBench dataset. Using Target, pixelILT, litho, resist and printed stage data, it quantified each stage’s error contribution and related pattern characteristics to final print quality. The Target → PixelILT step accounted for the largest share of error; for Metal layers, shape complexity combined with CD was decisive, while Spacing dominated for Via layers. Comparing synthetic and real data showed printed quality degrading with geometric complexity, and FFT-based analysis proved effective for quantifying that complexity."
+  },
+  "tech": [
+    "Python",
+    "FFT 분석",
+    "LithoBench"
+  ],
+  "result": {
+    "ko": "Layer 특성에 맞춘 차별화된 OPC/ILT 전략이 필요하다는 인사이트를 제시했습니다.",
+    "en": "Showed that OPC/ILT strategies should be differentiated by layer characteristics."
+  },
+  "team": [
+    {
+      "name": "백승이",
+      "cohort": 13
+    },
+    {
+      "name": "권나연",
+      "cohort": 14
+    },
+    {
+      "name": "여준호",
+      "cohort": 14
+    },
+    {
+      "name": "배연욱",
+      "cohort": 15
+    },
+    {
+      "name": "백가은",
+      "cohort": 15
+    }
+  ]
+}

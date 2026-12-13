@@ -1,0 +1,90 @@
+{
+  "projectTypes": [
+    {
+      "id": "eda",
+      "label": {
+        "ko": "EDA",
+        "en": "EDA"
+      }
+    },
+    {
+      "id": "modeling",
+      "label": {
+        "ko": "모델링",
+        "en": "Modeling"
+      }
+    },
+    {
+      "id": "industry",
+      "label": {
+        "ko": "기업연계",
+        "en": "Industry"
+      }
+    }
+  ],
+  "projectFields": [
+    {
+      "id": "nlp",
+      "label": {
+        "ko": "NLP",
+        "en": "NLP"
+      }
+    },
+    {
+      "id": "cv",
+      "label": {
+        "ko": "CV",
+        "en": "CV"
+      }
+    },
+    {
+      "id": "gen",
+      "label": {
+        "ko": "생성모델",
+        "en": "Generative"
+      }
+    },
+    {
+      "id": "rl",
+      "label": {
+        "ko": "강화학습",
+        "en": "RL"
+      }
+    },
+    {
+      "id": "mm",
+      "label": {
+        "ko": "Multi-modal",
+        "en": "Multi-modal"
+      }
+    },
+    {
+      "id": "rec",
+      "label": {
+        "ko": "Rec-Sys",
+        "en": "Rec-Sys"
+      }
+    },
+    {
+      "id": "ts",
+      "label": {
+        "ko": "시계열",
+        "en": "Time series"
+      }
+    },
+    {
+      "id": "ml",
+      "label": {
+        "ko": "머신러닝",
+        "en": "ML"
+      }
+    },
+    {
+      "id": "da",
+      "label": {
+        "ko": "데이터 분석",
+        "en": "Data analysis"
+      }
+    }
+  ]
+}

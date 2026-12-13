@@ -1,0 +1,50 @@
+{
+  "id": "e252-tourism",
+  "semester": "2025-2",
+  "order": 150,
+  "type": "eda",
+  "field": "da",
+  "awarded": false,
+  "thumb": "assets/projects/thumbs/e252-tourism.webp",
+  "file": null,
+  "title": {
+    "ko": "온라인 리뷰·인프라 통합으로 본 국내 관광객 유입 요인 분석",
+    "en": "What Draws Domestic Tourists: Reviews and Infrastructure Combined"
+  },
+  "summary": {
+    "ko": "공공 관광 인프라 지표와 네이버 지도 리뷰 감성을 결합해 지역별 방문자 수 결정 요인을 분석",
+    "en": "Combining public tourism-infrastructure data with Naver Map review sentiment to explain regional visitor counts"
+  },
+  "overview": {
+    "ko": "관광팀은 공공 관광 인프라 데이터와 네이버 지도 리뷰 데이터를 통합해 지역별 방문자 수를 결정하는 핵심 요인을 분석했습니다. 관광안내소·숙박·축제 등 정량 인프라 지표를 행정구역 단위로 정리하고, 리뷰 텍스트에 감성 분석과 키워드 임베딩을 수행해 정성 정보를 수치화한 뒤 회귀분석과 공간 시각화로 인사이트를 도출했습니다. 안내소 수가 방문자 수 증가와 가장 강한 연관성을 보였고 축제는 약한 양의 효과를, 숙박 시설은 단순 수량만으로는 유의한 영향을 설명하지 못했습니다. 상위 방문지는 긍정 감성이 높은 반면 하위 방문지는 불친절·가격·소음 등 부정 키워드가 두드러졌습니다.",
+    "en": "The tourism team merged public tourism-infrastructure data with Naver Map reviews to identify what drives regional visitor counts. Infrastructure indicators (information centers, lodging, festivals) were aggregated by district, review text was quantified with sentiment analysis and keyword embeddings, and regression plus spatial visualization surfaced insights: information centers had the strongest association with visits, festivals a weak positive effect, and lodging counts alone no significant effect; top destinations showed high positive sentiment while low-ranked ones were marked by complaints about rudeness, price and noise."
+  },
+  "tech": [
+    "Sentiment Analysis",
+    "Keyword Embedding",
+    "Regression",
+    "Spatial Visualization"
+  ],
+  "result": {
+    "ko": "인프라 개선·축제 전략·숙박 품질 관리 등 지역 관광 활성화를 위한 실질적 정책·서비스 기획 방안을 제안했습니다.",
+    "en": "Proposed concrete policy and service plans — infrastructure upgrades, festival strategy, lodging quality — to boost regional tourism."
+  },
+  "team": [
+    {
+      "name": "강승우",
+      "cohort": 13
+    },
+    {
+      "name": "이진우",
+      "cohort": 13
+    },
+    {
+      "name": "고서연",
+      "cohort": 14
+    },
+    {
+      "name": "신지원",
+      "cohort": 14
+    }
+  ]
+}

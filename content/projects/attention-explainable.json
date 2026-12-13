@@ -1,0 +1,52 @@
+{
+  "id": "attention-explainable",
+  "semester": "2026-1",
+  "order": 10,
+  "type": "modeling",
+  "field": "nlp",
+  "awarded": false,
+  "thumb": "assets/projects/thumbs/attention-explainable.webp",
+  "file": "assets/projects/attention-explainable.pdf",
+  "title": {
+    "ko": "Is Attention Explainable?",
+    "en": "Is Attention Explainable?"
+  },
+  "summary": {
+    "ko": "수능 영어 문제로 검증한 Attention 기반 설명가능성의 한계",
+    "en": "Testing whether attention explains model reasoning, on Korean CSAT English problems"
+  },
+  "overview": {
+    "ko": "NLP1팀은 “Attention은 과연 모델의 추론 근거를 설명할 수 있는가?”라는 질문을 검증하기 위해, 수능 영어 순서배열·문장삽입 문제(SOP 태스크)를 풀고 근거를 제시하는 모델을 구현했습니다. arXiv 논문 요약 40만 건으로 기초 학습을 수행한 뒤 2017~2025년 수능·교육청 기출 문제로 도메인 파인튜닝하는 2단계 전이학습 구조를 설계했으며, BERT·BiLSTM·CNN 세 모델을 동일 조건에서 비교했습니다. 핵심 발견은 Attention과 Gradient의 일치도(Kendall τ)가 전 모델에서 0.17~0.21에 그쳤다는 점입니다. LLM(ChatGPT·Gemini·Claude) 및 인간 피험자의 근거 단어와 비교했을 때도 Attention보다 Gradient가 더 높은 일치도를 보였습니다. 추가로 DeBERTa 기반 문장삽입 모델(PMR 최대 95.0%)과 RoBERTa+FusionTransformer 기반 순서배열 모델(PMR 최대 87.9%)도 구현해 성능 상한을 함께 탐색했습니다.",
+    "en": "NLP1 tested whether attention truly explains model reasoning by building models that solve and justify Korean CSAT English ordering/insertion (SOP) tasks. A two-stage transfer-learning setup (400k arXiv abstracts → 2017–2025 CSAT items) compared BERT, BiLSTM and CNN under identical conditions. Attention–gradient agreement (Kendall τ) stayed at 0.17–0.21 across all models, and gradient aligned better with LLM and human rationales than attention did. DeBERTa insertion (PMR up to 95.0%) and RoBERTa+FusionTransformer ordering (up to 87.9%) models probed the performance ceiling."
+  },
+  "tech": [
+    "PyTorch",
+    "BERT",
+    "BiLSTM",
+    "CNN",
+    "DeBERTa",
+    "RoBERTa"
+  ],
+  "result": {
+    "ko": "Attention을 설명 근거로 직접 사용하는 것의 한계를 실증하고, Gradient 기반 해석이 더 신뢰할 수 있는 대안임을 수능 벤치마크로 검증했습니다.",
+    "en": "Demonstrated the limits of attention as an explanation and validated gradient-based interpretation as a more reliable alternative on a concrete CSAT benchmark."
+  },
+  "team": [
+    {
+      "name": "구기현",
+      "cohort": 14
+    },
+    {
+      "name": "권나연",
+      "cohort": 14
+    },
+    {
+      "name": "어희정",
+      "cohort": 14
+    },
+    {
+      "name": "조유빈",
+      "cohort": 15
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "id": "e252-baseball",
+  "semester": "2025-2",
+  "order": 130,
+  "type": "eda",
+  "field": "da",
+  "awarded": false,
+  "thumb": "assets/projects/thumbs/e252-baseball.webp",
+  "file": null,
+  "title": {
+    "ko": "한국 야구의 국제경쟁력: KBO-NPB 지표를 중심으로",
+    "en": "Korea’s International Baseball Competitiveness: KBO vs. NPB"
+  },
+  "summary": {
+    "ko": "2005~2024 리그 지표·한일전 Elo·PCA 리그 품질 지수로 대표팀 경쟁력 하락의 원인을 진단",
+    "en": "League metrics 2005–2024, Korea–Japan Elo ratings and a PCA league-quality index to diagnose the national team’s decline"
+  },
+  "overview": {
+    "ko": "스포츠팀은 한국 야구의 국제 경쟁력 약화 원인을 분석하기 위해 KBO와 일본 NPB의 장기 성적 지표, 한·일전 기록, 리그 품질 지수를 정량적으로 비교했습니다. 2005~2024년 KBO·NPB의 투수·타자·속도 지표를 수집해 추세를 살펴본 결과 KBO가 전반적으로 낮은 수준이지만 격차가 지속적으로 확대된다고 보기는 어려웠습니다. 한·일전 국제대회 데이터로 산출한 Elo 레이팅에서는 2010년대 이후 한국 대표팀의 경쟁력이 일본 대비 꾸준히 하락하는 경향이 두드러졌고, PCA로 6개 핵심 지표를 통합한 ‘리그 품질 지수’와 국제 경쟁력 간에는 뚜렷한 상관관계가 나타나지 않아 단기전 변동성, 대표팀 구성 방식 등 외적 요인의 영향이 크다는 점이 드러났습니다.",
+    "en": "The sports team compared long-run KBO and NPB performance metrics, Korea–Japan head-to-head records and a league-quality index to explain Korea’s declining international competitiveness. Pitching, hitting and velocity metrics from 2005–2024 showed KBO trailing NPB without a clearly widening gap; Elo ratings from international games showed a steady decline for Korea since the 2010s; and a PCA-based league-quality index showed no clear link with national-team results, pointing to external factors such as short-series variance and roster construction."
+  },
+  "tech": [
+    "Elo Rating",
+    "PCA",
+    "KBO · NPB Stats",
+    "Python"
+  ],
+  "result": {
+    "ko": "리그 자체의 퇴보로 단정하긴 어렵지만 대표팀 경쟁력 저하는 분명하며, 선수 육성 구조와 대표팀 운영 방식의 개선이 필요함을 시사했습니다.",
+    "en": "Found no clear league decline but a definite drop in national-team competitiveness, calling for changes in player development and team operations."
+  },
+  "team": [
+    {
+      "name": "김선기",
+      "cohort": 13
+    },
+    {
+      "name": "정주은",
+      "cohort": 13
+    },
+    {
+      "name": "김서윤",
+      "cohort": 14
+    },
+    {
+      "name": "신동준",
+      "cohort": 14
+    },
+    {
+      "name": "조재우",
+      "cohort": 14
+    }
+  ]
+}

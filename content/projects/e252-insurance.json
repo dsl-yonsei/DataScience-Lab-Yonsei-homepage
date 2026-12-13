@@ -1,0 +1,54 @@
+{
+  "id": "e252-insurance",
+  "semester": "2025-2",
+  "order": 100,
+  "type": "eda",
+  "field": "ts",
+  "awarded": false,
+  "thumb": "assets/projects/thumbs/e252-insurance.webp",
+  "file": null,
+  "title": {
+    "ko": "건강보험 데이터를 활용한 공·사 건강보험제도 분석",
+    "en": "Public and Private Health Insurance: A Data-Driven Analysis"
+  },
+  "summary": {
+    "ko": "급여 의료비 추세를 ARIMA로 예측하고 비급여 위험 스코어로 보장 사각지대를 평가",
+    "en": "Forecasting covered medical costs with ARIMA and scoring non-covered risk to find coverage gaps"
+  },
+  "overview": {
+    "ko": "경제팀은 국민건강보험과 실손의료보험 데이터를 기반으로 급여 의료비의 중기 추세를 예측하고 비급여 질환군의 정책 타당성을 검증하기 위해 정량적 분석을 수행했습니다. 질병 분류 체계(KCD)를 정비하고 진료비·급여비·본인부담금·보장률 등 재정 변수를 전처리한 뒤, ARIMA 모델로 급여 의료비의 증가 경향과 4·5세대 실손보험 기준 적용 시 보험금 지출 변화를 추정했습니다. 비급여 영역에서는 질병 중증도와 경제적 부담을 결합한 위험 스코어로 고위험군을 도출하고, 이를 기존 산정특례 질환과 비교해 정책 기준의 반영 정도와 보장 사각지대를 평가했습니다.",
+    "en": "The economics team analyzed National Health Insurance and private indemnity-insurance data to forecast covered medical spending and test the policy rationale for non-covered disease groups. After standardizing KCD disease codes and preprocessing fiscal variables, ARIMA models projected covered-cost growth and the change in payouts under 4th/5th-generation indemnity rules. For non-covered care, a risk score combining severity and financial burden identified high-risk groups, which were compared with existing special-calculation diseases to assess coverage gaps."
+  },
+  "tech": [
+    "ARIMA",
+    "KCD 분류",
+    "Risk Scoring",
+    "Python"
+  ],
+  "result": {
+    "ko": "건강보험 재정 건전성과 실손보험 보장 체계 개선을 위한 데이터 기반 정책 인사이트를 제시했습니다.",
+    "en": "Provided data-driven policy insights for NHI fiscal soundness and indemnity-insurance coverage design."
+  },
+  "team": [
+    {
+      "name": "박지은",
+      "cohort": 7
+    },
+    {
+      "name": "박수빈",
+      "cohort": 13
+    },
+    {
+      "name": "이채원",
+      "cohort": 13
+    },
+    {
+      "name": "권나연",
+      "cohort": 14
+    },
+    {
+      "name": "이건일",
+      "cohort": 14
+    }
+  ]
+}

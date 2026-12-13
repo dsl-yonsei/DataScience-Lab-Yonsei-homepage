@@ -1,0 +1,55 @@
+{
+  "id": "heart-cvgnal",
+  "semester": "2026-1",
+  "order": 70,
+  "type": "modeling",
+  "field": "cv",
+  "awarded": false,
+  "thumb": null,
+  "file": "assets/projects/heart-cvgnal.pdf",
+  "title": {
+    "ko": "실시간 호감도 측정 데이팅 시뮬레이터 (Heart CV-gnal)",
+    "en": "Heart CV-gnal — Real-time Attraction-Scoring Dating Simulator"
+  },
+  "summary": {
+    "ko": "순수 컴퓨터 비전만으로 신체 언어에서 실시간 호감도를 측정하는 인터랙티브 데이팅 시뮬레이터",
+    "en": "An interactive dating simulator that scores attraction in real time from body language, using pure computer vision"
+  },
+  "overview": {
+    "ko": "CV팀은 순수 컴퓨터 비전만으로 실시간 호감도를 측정하는 interactive 데이팅 시뮬레이터를 구축했습니다. 먼저 MediaPipe Holistic으로 468개의 얼굴 랜드마크와 33개의 신체 관절 좌표를 추출하고, 카메라 거리에 불변하는 정규화 비율(mouth ratio, eye ratio, shoulder ratio 등)로 변환해 특징 벡터를 구성했습니다. 이후 3초간의 캘리브레이션 단계에서 개인 기준치를 측정하고, 5초 윈도우 단위로 5가지 신호를 평가해 0~100점 범위의 호감도 점수를 산출했습니다. 추가로 Claude Vision API(Haiku)를 30초 주기의 비동기 데몬 스레드로 연동해 규칙 기반 점수와 VLM 분석 점수를 0.65 : 0.35 비율로 혼합하는 교차 검증 구조를 도입했습니다. 결과는 Flask 웹 서버와 OpenCV 데스크톱 앱 두 가지 형태로 제공됩니다.",
+    "en": "The CV team built an interactive dating simulator that measures attraction in real time using computer vision alone. MediaPipe Holistic extracts 468 facial landmarks and 33 body joints, converted into camera-distance-invariant normalized ratios (mouth, eye, shoulder ratios) to form feature vectors. After a 3-second calibration for personal baselines, five signals are evaluated in 5-second windows to produce a 0–100 attraction score. A Claude Vision API (Haiku) daemon thread runs asynchronously every 30 seconds, cross-validating rule-based scores with VLM analysis at a 0.65 : 0.35 blend. Delivered as both a Flask web server and an OpenCV desktop app."
+  },
+  "tech": [
+    "Python",
+    "MediaPipe Holistic",
+    "OpenCV",
+    "Claude Vision API",
+    "Flask"
+  ],
+  "result": {
+    "ko": "음성·텍스트 없이 신체 언어만으로 호감도를 정량화함으로써, 비언어적 신호 기반 감정 인식의 가능성을 탐구했습니다.",
+    "en": "Quantified attraction from body language alone — no audio or text — exploring the potential of nonverbal-signal-based emotion recognition."
+  },
+  "team": [
+    {
+      "name": "윤동영",
+      "cohort": 14
+    },
+    {
+      "name": "신태희",
+      "cohort": 14
+    },
+    {
+      "name": "박성하",
+      "cohort": 15
+    },
+    {
+      "name": "김재현",
+      "cohort": 15
+    },
+    {
+      "name": "배소윤",
+      "cohort": 15
+    }
+  ]
+}

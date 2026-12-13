@@ -1,0 +1,50 @@
+{
+  "id": "m252-prellm",
+  "semester": "2025-2",
+  "order": 80,
+  "type": "modeling",
+  "field": "rec",
+  "awarded": false,
+  "thumb": "assets/projects/thumbs/m252-prellm.webp",
+  "file": null,
+  "title": {
+    "ko": "PRELLM: LLM 기반 논문 추천 시스템",
+    "en": "PRELLM: Paper Recommendation Integrated with LLM"
+  },
+  "summary": {
+    "ko": "이질적 그래프 HGNN 임베딩과 LLM 문맥 표현을 결합한 하이브리드 논문 추천",
+    "en": "Hybrid paper recommendation combining heterogeneous-graph HGNN embeddings with LLM context"
+  },
+  "overview": {
+    "ko": "그래프추천팀은 기존 논문 추천 시스템의 한계를 보완하기 위해 LLM과 그래프 신호를 결합한 하이브리드 추천 구조를 구축했습니다. 논문·저자·키워드 등으로 구성된 이질적 그래프를 구축하고 HeCo·HGMAE·MVSE 등 다양한 HGNN 모델을 학습해 그래프 상의 의미적 관계를 임베딩으로 추출했습니다. 이후 LLM이 생성하는 문맥적 표현과 그래프 임베딩을 연동하는 파이프라인을 구성해, 검색 쿼리나 사용자 관심 분야를 그래프 구조와 일치시키는 방식으로 추천 품질을 향상시켰습니다.",
+    "en": "The graph team built a hybrid paper recommender that fuses LLM and graph signals. It constructed a heterogeneous graph of papers, authors and keywords, trained HGNN models such as HeCo, HGMAE and MVSE to embed semantic relations, and linked those embeddings with LLM-generated contextual representations so that search queries and user interests align with graph structure."
+  },
+  "tech": [
+    "Heterogeneous GNN",
+    "HeCo · HGMAE · MVSE",
+    "LLM",
+    "PyTorch"
+  ],
+  "result": {
+    "ko": "LLM의 자연어 이해와 HGNN의 구조적 표현력을 통합해 기존 서비스보다 정교한 논문 탐색·추천 가능성을 제시했습니다.",
+    "en": "Combined LLM language understanding with HGNN structural power for finer-grained paper discovery."
+  },
+  "team": [
+    {
+      "name": "양재화",
+      "cohort": 13
+    },
+    {
+      "name": "이승현",
+      "cohort": 13
+    },
+    {
+      "name": "고서연",
+      "cohort": 14
+    },
+    {
+      "name": "김서윤",
+      "cohort": 14
+    }
+  ]
+}

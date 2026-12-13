@@ -1,0 +1,50 @@
+{
+  "id": "e251-marketing",
+  "semester": "2025-1",
+  "order": 80,
+  "type": "eda",
+  "field": "da",
+  "awarded": false,
+  "thumb": "assets/projects/thumbs/e251-marketing.webp",
+  "file": null,
+  "title": {
+    "ko": "서울시 인구 이동·카드 소비 분석 및 지역 맞춤형 마케팅 전략 제안",
+    "en": "Seoul Mobility & Card Spending Analysis for Local Marketing"
+  },
+  "summary": {
+    "ko": "강남·서초·송파 상권의 인구 유입과 카드 소비 특성을 분석해 지역 특화 마케팅 전략을 제안",
+    "en": "Analyzing footfall and card spending in Gangnam, Seocho and Songpa to propose district-specific marketing"
+  },
+  "overview": {
+    "ko": "마케팅팀은 서울시 주요 상권(강남구·서초구·송파구)을 중심으로 인구 유입과 카드 소비 데이터를 분석해 지역별 소비 특성과 트렌드를 파악했습니다. 이를 바탕으로 SSG페이 연동 팝업스토어·커뮤니티 이벤트, 랜드마크 할인 패스, 시간대별 소액 결제 이벤트, 프리미엄 네트워킹 라운지 등 지역별로 특화된 마케팅 전략을 제안했습니다.",
+    "en": "The marketing team analyzed population inflow and card-spending data for Seoul’s key commercial districts (Gangnam, Seocho, Songpa) to characterize local consumption patterns, then proposed district-specific strategies such as SSG Pay-linked pop-up stores and community events, landmark discount passes, time-of-day micro-payment promotions and premium networking lounges."
+  },
+  "tech": [
+    "Card Spending Data",
+    "Population Mobility Data",
+    "EDA",
+    "Python"
+  ],
+  "result": {
+    "ko": "지역별 소비 특성에 맞춘 실행 가능한 마케팅 전략을 제안했습니다.",
+    "en": "Delivered actionable, district-tailored marketing strategies."
+  },
+  "team": [
+    {
+      "name": "백두형",
+      "cohort": 11
+    },
+    {
+      "name": "백민경",
+      "cohort": 12
+    },
+    {
+      "name": "백승이",
+      "cohort": 13
+    },
+    {
+      "name": "강승우",
+      "cohort": 13
+    }
+  ]
+}

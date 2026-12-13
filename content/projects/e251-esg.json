@@ -1,0 +1,54 @@
+{
+  "id": "e251-esg",
+  "semester": "2025-1",
+  "order": 90,
+  "type": "eda",
+  "field": "da",
+  "awarded": false,
+  "thumb": "assets/projects/thumbs/e251-esg.webp",
+  "file": null,
+  "title": {
+    "ko": "ESG 활동이 기업 재무지표에 미치는 영향 분석",
+    "en": "How ESG Activity Affects Corporate Financials"
+  },
+  "summary": {
+    "ko": "코스피 상장사 패널 분석으로 ESG 등급과 8개 재무지표의 관계를 산업별로 비교",
+    "en": "Panel analysis of KOSPI firms relating ESG ratings to eight financial metrics across industries"
+  },
+  "overview": {
+    "ko": "경제팀은 기업의 ESG(환경·사회·지배구조) 활동이 재무지표에 미치는 영향을 분석하기 위해 코스피 상장 기업 데이터를 수집해 정량 분석을 수행했습니다. 수익성·안정성·활동성·유동성 등 8가지 재무지표를 중심으로 ESG 등급과의 관계를 패널 분석 기법으로 평가했으며, 당해년도와 다음 해의 영향을 구분해 살펴보았습니다. 산업별로는 18개 주요 산업군을 대상으로 개별 분석과 군집화를 진행해 ESG 영향력의 구조적 차이를 비교했습니다.",
+    "en": "The economics team collected KOSPI-listed company data to quantify how ESG activity affects financial performance. Panel analysis related ESG ratings to eight metrics spanning profitability, stability, activity and liquidity, separating same-year and next-year effects, and 18 major industries were analyzed individually and clustered to compare structural differences in ESG impact."
+  },
+  "tech": [
+    "Panel Analysis",
+    "Clustering",
+    "KOSPI Financial Data",
+    "Python"
+  ],
+  "result": {
+    "ko": "기업 전략 수립에 도움이 되는 산업별 ESG 영향 인사이트를 제공했습니다.",
+    "en": "Provided industry-level ESG impact insights to inform corporate strategy."
+  },
+  "team": [
+    {
+      "name": "이정우",
+      "cohort": 12
+    },
+    {
+      "name": "서지니",
+      "cohort": 12
+    },
+    {
+      "name": "김선기",
+      "cohort": 13
+    },
+    {
+      "name": "이승현",
+      "cohort": 13
+    },
+    {
+      "name": "한연주",
+      "cohort": 13
+    }
+  ]
+}

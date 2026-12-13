@@ -1,0 +1,51 @@
+{
+  "id": "m251-webtoon",
+  "semester": "2025-1",
+  "order": 20,
+  "type": "modeling",
+  "field": "gen",
+  "awarded": false,
+  "thumb": "assets/projects/thumbs/m251-webtoon.webp",
+  "file": null,
+  "title": {
+    "ko": "웹툰 남주가 토르였으면",
+    "en": "What If the Webtoon Lead Were Thor?"
+  },
+  "summary": {
+    "ko": "웹툰 주인공 얼굴을 실제 인물로 교체하는 스타일 전이·페이스 스왑·인페인팅 파이프라인",
+    "en": "A style-transfer, face-swap and inpainting pipeline that recasts a webtoon lead as a real person"
+  },
+  "overview": {
+    "ko": "생성모델팀은 웹툰 『국세청 망나니』의 주인공을 실제 인물(예: 크리스 헴스워스)로 대체해 콘텐츠를 새롭게 생성하는 모델을 개발했습니다. 148화 분량의 웹툰 이미지를 수집하고 Face++ API로 얼굴 영역을 추출해 고화질 얼굴 데이터셋을 구축한 뒤, CLIP·Logistic Regression·파인튜닝한 VGG19로 얼굴 분류기를 만들었습니다. Style Transfer에는 JoJoGAN을 선택하고 Identity Loss를 추가해 캐릭터의 정체성을 보존하면서 자연스러운 전이를 구현했으며, Face Swap 모델로 표정·시선·각도를 맞추고 U-Net·PatchGAN 기반 Inpainting으로 합성 주변부를 복원했습니다. 마지막으로 OCR로 텍스트를 추출해 주인공 이름을 새 이름으로 교체했습니다.",
+    "en": "The generative-model team recast the protagonist of the webtoon “국세청 망나니” as a real person (e.g., Chris Hemsworth). From 148 episodes it built a high-quality face dataset via Face++ detection, trained face classifiers (CLIP, logistic regression, fine-tuned VGG19), used JoJoGAN with an added identity loss for style transfer, aligned expression, gaze and pose with a face-swap model, cleaned seams with U-Net/PatchGAN inpainting, and swapped the character’s name in the text via OCR."
+  },
+  "tech": [
+    "JoJoGAN",
+    "Face Swap",
+    "U-Net · PatchGAN Inpainting",
+    "CLIP · VGG19",
+    "OCR"
+  ],
+  "result": {
+    "ko": "이미지 생성·얼굴 합성·텍스트 교체를 통합해 웹툰 콘텐츠의 새로운 창작 가능성을 제시했습니다.",
+    "en": "Integrated generation, face synthesis and text replacement to open new creative possibilities for webtoons."
+  },
+  "team": [
+    {
+      "name": "곽도윤",
+      "cohort": 13
+    },
+    {
+      "name": "김건우",
+      "cohort": 12
+    },
+    {
+      "name": "윤형진",
+      "cohort": 10
+    },
+    {
+      "name": "이유주",
+      "cohort": 13
+    }
+  ]
+}

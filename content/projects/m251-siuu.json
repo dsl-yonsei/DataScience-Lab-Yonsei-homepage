@@ -1,0 +1,33 @@
+{
+  "id": "m251-siuu",
+  "semester": "2025-1",
+  "order": 70,
+  "type": "modeling",
+  "field": "rl",
+  "awarded": false,
+  "thumb": "assets/projects/thumbs/m251-siuu.webp",
+  "file": null,
+  "title": {
+    "ko": "SIUU: A Reinforcement-Learned Optimizer",
+    "en": "SIUU: A Reinforcement-Learned Optimizer"
+  },
+  "summary": {
+    "ko": "Hand-made 옵티마이저와 LR 스케줄러를 모방학습 + PPO·DQN으로 대체하는 학습된 최적화기",
+    "en": "Replacing hand-crafted optimizers and LR schedulers with a learned optimizer trained via imitation and PPO/DQN"
+  },
+  "overview": {
+    "ko": "강화학습팀은 딥러닝 모델 학습에 쓰이는 optimizer가 모두 hand-made라는 점에 문제를 제기하고, 이를 신경망으로 자동화하는 한편 최적화 과정을 sequential decision 문제로 해석해 강화학습으로 최적화하는 방식을 제시했습니다. Optimizer의 차원이 커서 차원이 작은 LR 스케줄러(LRS)도 함께 최적화했으며, 기존 hand-made optimizer와 LRS를 imitation learning으로 학습한 뒤 PPO·DQN을 사용해 학습이 일정 threshold까지 빠르게 수렴하도록 reward를 설계해 훈련했습니다.",
+    "en": "The RL team questioned why deep-learning optimizers are all hand-crafted, automating them with neural networks and framing optimization as a sequential decision problem solved with RL. Because optimizers are high-dimensional, the lower-dimensional LR scheduler was optimized jointly: existing optimizers and schedulers were first imitated, then PPO and DQN agents were trained with rewards for reaching a convergence threshold quickly."
+  },
+  "tech": [
+    "Imitation Learning",
+    "PPO",
+    "DQN",
+    "Learned Optimizer"
+  ],
+  "result": {
+    "ko": "옵티마이저와 LR 스케줄러 설계를 강화학습으로 자동화하는 접근을 제시했습니다.",
+    "en": "Proposed automating optimizer and LR-scheduler design with reinforcement learning."
+  },
+  "team": []
+}

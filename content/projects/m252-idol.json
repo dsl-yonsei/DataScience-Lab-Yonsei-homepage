@@ -1,0 +1,51 @@
+{
+  "id": "m252-idol",
+  "semester": "2025-2",
+  "order": 20,
+  "type": "modeling",
+  "field": "gen",
+  "awarded": false,
+  "thumb": "assets/projects/thumbs/m252-idol.webp",
+  "file": null,
+  "title": {
+    "ko": "생모팀, 데뷔하다: 올데싸 프로젝트",
+    "en": "Idolization: K-pop Agency-Style Portrait Generation"
+  },
+  "summary": {
+    "ko": "얼굴 정체성을 유지한 채 SM·YG·JYP 스타일을 입히는 ‘아이돌화’ 생성 파이프라인",
+    "en": "An identity-preserving pipeline that renders a face in the visual style of SM, YG or JYP"
+  },
+  "overview": {
+    "ko": "생성모델팀은 개인 얼굴 이미지를 기반으로 SM·YG·JYP 등 K-Pop 3대 기획사의 시각적 스타일을 적용하되 원본 얼굴의 정체성을 유지하는 ‘아이돌화(Idolization)’ 생성 파이프라인을 구축했습니다. 기획사별 고품질 정면 사진을 수집해 LoRA로 스타일 특성을 학습했고, IP-Adapter FaceID Plus v2를 적용해 생성 과정에서 사용자의 실제 얼굴 형태가 보존되도록 했습니다. 생성된 얼굴은 ReActor FaceSwap으로 실제 아이돌 사진과 자연스럽게 합성되었으며, RealESRGAN과 CodeFormer로 고해상도 복원과 디테일 개선을 수행했습니다. 전체 과정은 ComfyUI 워크플로우로 자동화되어 성별·기획사별 스타일 변환이 가능합니다.",
+    "en": "The generative-model team built an “Idolization” pipeline that applies the visual style of Korea’s big three K-pop agencies (SM, YG, JYP) to a personal photo while preserving facial identity. Agency-specific styles were learned with LoRA from curated frontal photos; IP-Adapter FaceID Plus v2 preserved the user’s facial structure; ReActor FaceSwap composited the result onto real idol photos; and RealESRGAN + CodeFormer handled upscaling and detail restoration. The whole flow is automated in ComfyUI with gender- and agency-specific style switches."
+  },
+  "tech": [
+    "LoRA",
+    "IP-Adapter FaceID",
+    "ReActor",
+    "RealESRGAN · CodeFormer",
+    "ComfyUI"
+  ],
+  "result": {
+    "ko": "스타일·정체성·사진 사실성 세 요소를 통합적으로 제어하는 생성 모델링 접근을 제시하고 엔터테인먼트 응용 가능성을 탐색했습니다.",
+    "en": "Demonstrated joint control of style, identity and photorealism, and explored entertainment applications."
+  },
+  "team": [
+    {
+      "name": "이유주",
+      "cohort": 13
+    },
+    {
+      "name": "정주은",
+      "cohort": 13
+    },
+    {
+      "name": "이건일",
+      "cohort": 14
+    },
+    {
+      "name": "어희정",
+      "cohort": 14
+    }
+  ]
+}

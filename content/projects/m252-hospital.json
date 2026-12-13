@@ -1,0 +1,55 @@
+{
+  "id": "m252-hospital",
+  "semester": "2025-2",
+  "order": 30,
+  "type": "modeling",
+  "field": "nlp",
+  "awarded": false,
+  "thumb": "assets/projects/thumbs/m252-hospital.webp",
+  "file": null,
+  "title": {
+    "ko": "병원 예약 자동화 Multi-AI Agent",
+    "en": "Hospital Booking Multi-AI Agent"
+  },
+  "summary": {
+    "ko": "LangGraph 기반 관리자·예약·RAG 에이전트가 협업해 병원 예약을 끝까지 자동화",
+    "en": "LangGraph supervisor, booking and RAG agents that automate hospital reservations end to end"
+  },
+  "overview": {
+    "ko": "NLP2팀은 병원 예약 과정을 자동화하기 위해 LangGraph 기반의 Multi-Agent 시스템을 구축했습니다. 사용자 입력을 분석하는 관리자 에이전트, 예약 절차를 담당하는 예약 에이전트, 증상 기반 의료진 매칭을 수행하는 RAG 에이전트가 유기적으로 협업하는 구조를 설계했습니다. Supabase MCP 툴로 예약 생성·변경·조회 기능을 통합했고, Tavily 검색으로 운영시간·위치 등 병원 정보를 실시간으로 제공했습니다. 전체 워크플로우는 LangGraph로 관리되어 상태 추적과 라우팅이 자동화되며, RAG 서버와 연동된 의료진 추천 기능으로 사용자의 증상에 맞는 진료과를 안내합니다. LangGraph Studio와 터미널 인터페이스로 실시간 디버깅과 대화형 테스트도 지원합니다.",
+    "en": "NLP2 built a LangGraph-based multi-agent system that automates hospital booking: a supervisor agent interprets user input, a booking agent handles the reservation flow, and a RAG agent matches symptoms to clinicians. Supabase MCP tools power create/update/lookup of reservations, and Tavily search supplies real-time hospital details such as hours and location. LangGraph manages state and routing, a RAG server recommends the right department, and LangGraph Studio plus a terminal UI enable live debugging and conversational testing."
+  },
+  "tech": [
+    "LangGraph",
+    "Supabase MCP",
+    "Tavily",
+    "RAG",
+    "LLM"
+  ],
+  "result": {
+    "ko": "정보 수집·의사결정·데이터 입력까지 완전 자동화해 실사용에 가까운 LLM 기반 예약 시스템의 가능성을 보여주었습니다.",
+    "en": "Fully automated information gathering, decision-making and data entry, showing a near-production LLM booking system."
+  },
+  "team": [
+    {
+      "name": "김건우",
+      "cohort": 12
+    },
+    {
+      "name": "김은희",
+      "cohort": 12
+    },
+    {
+      "name": "박세현",
+      "cohort": 13
+    },
+    {
+      "name": "신동준",
+      "cohort": 14
+    },
+    {
+      "name": "여준호",
+      "cohort": 14
+    }
+  ]
+}

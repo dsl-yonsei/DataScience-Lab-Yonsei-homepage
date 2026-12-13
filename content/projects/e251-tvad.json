@@ -1,0 +1,50 @@
+{
+  "id": "e251-tvad",
+  "semester": "2025-1",
+  "order": 130,
+  "type": "eda",
+  "field": "da",
+  "awarded": false,
+  "thumb": "assets/projects/thumbs/e251-tvad.webp",
+  "file": null,
+  "title": {
+    "ko": "광고DB 데이터 기반 TV광고 시청률을 높이는 요인 분석",
+    "en": "What Raises TV Ad Ratings: An Ad-Database Analysis"
+  },
+  "summary": {
+    "ko": "광고 시간대·길이·제품 카테고리와 시청률의 관계를 분석해 편성 전략을 제안",
+    "en": "Relating ad slot, length and product category to ratings to guide scheduling strategy"
+  },
+  "overview": {
+    "ko": "미디어팀은 광고 DB 데이터를 바탕으로 TV 광고 시청률에 영향을 미치는 다양한 요인을 분석했습니다. 광고 시간대, 광고 길이, 제품 카테고리 등 변수 간의 관계를 살펴보고 시청률과의 상관성을 파악해, 광고 효과를 극대화할 수 있는 전략적 시간대 선택, 시청률이 높은 광고 유형 식별, 광고 길이 최적화 등의 인사이트를 도출했습니다.",
+    "en": "The media team analyzed an advertising database to identify what drives TV ad ratings, examining relationships among time slot, ad length and product category and their correlation with ratings, and deriving insights on strategic slot selection, high-rating ad types and length optimization."
+  },
+  "tech": [
+    "Advertising DB",
+    "Correlation Analysis",
+    "EDA",
+    "Python"
+  ],
+  "result": {
+    "ko": "보다 효과적인 광고 기획 및 편성 전략 수립을 위한 데이터 기반 의사결정 방안을 제안했습니다.",
+    "en": "Proposed data-driven decision support for more effective ad planning and scheduling."
+  },
+  "team": [
+    {
+      "name": "복지민",
+      "cohort": 12
+    },
+    {
+      "name": "송채은",
+      "cohort": 13
+    },
+    {
+      "name": "이채원",
+      "cohort": 13
+    },
+    {
+      "name": "정주은",
+      "cohort": 13
+    }
+  ]
+}

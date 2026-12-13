@@ -1,0 +1,50 @@
+{
+  "id": "e251-er",
+  "semester": "2025-1",
+  "order": 110,
+  "type": "eda",
+  "field": "da",
+  "awarded": false,
+  "thumb": "assets/projects/thumbs/e251-er.webp",
+  "file": null,
+  "title": {
+    "ko": "응급실 과밀화 요인 분석 및 완화 방안 제안",
+    "en": "Drivers of Emergency Room Overcrowding and How to Ease Them"
+  },
+  "summary": {
+    "ko": "병상포화지수를 중심으로 사회적·개인적 요인을 분석해 응급실 과밀화 해소 방안을 제안",
+    "en": "Analyzing social and individual factors behind ER bed saturation to propose relief measures"
+  },
+  "overview": {
+    "ko": "의료팀은 응급실 과밀화 문제를 종합적으로 이해하고자 병상포화지수를 중심으로 사회적·개인적 요인에 대한 데이터를 분석했습니다. 사회적 요인에 대해서는 다양한 국가 통계 지표를 활용해 다중 회귀 분석을 실시했고, 개인적 요인은 한국의료패널 데이터로 응급실 이용 행태와 관련된 특성을 파악했습니다.",
+    "en": "The medical team examined ER overcrowding through the bed-saturation index, running multiple regression on national statistics for social factors and analyzing Korea Health Panel data for individual ER-use behavior."
+  },
+  "tech": [
+    "Multiple Regression",
+    "한국의료패널",
+    "National Statistics",
+    "Python"
+  ],
+  "result": {
+    "ko": "중증응급환자 관리, 비응급환자 분산, 1차 의료기관 기능 강화 등 응급실 과밀화 해소를 위한 정책 방안을 제안했습니다.",
+    "en": "Proposed policies including critical-patient management, non-urgent patient diversion and stronger primary care."
+  },
+  "team": [
+    {
+      "name": "추준식",
+      "cohort": 12
+    },
+    {
+      "name": "김지은",
+      "cohort": 12
+    },
+    {
+      "name": "곽도윤",
+      "cohort": 13
+    },
+    {
+      "name": "서승범",
+      "cohort": 13
+    }
+  ]
+}

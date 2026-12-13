@@ -1,0 +1,115 @@
+{
+  "status": "closed",
+  "formUrl": null,
+  "closedTitle": {
+    "ko": "16기 모집이 마감되었습니다",
+    "en": "Recruiting for the 16th cohort has closed"
+  },
+  "closedNote": {
+    "ko": "다음 기수 모집 일정은 확정되는 대로 이 페이지와 인스타그램(@dsl_yonsei)에 공지합니다.",
+    "en": "The next recruiting schedule will be announced here and on Instagram (@dsl_yonsei) once confirmed."
+  },
+  "title": {
+    "ko": "16기 신입 학회원 모집",
+    "en": "Recruiting the 16th Cohort"
+  },
+  "intro": {
+    "ko": "데이터로 성장하고 싶은 연세인을 기다립니다. 지원서 제출 및 문의: dsl16th.recruiting@gmail.com · 010-5501-6850",
+    "en": "We’re looking for Yonsei students who want to grow with data. Applications & inquiries: dsl16th.recruiting@gmail.com · 010-5501-6850"
+  },
+  "timelineTitle": {
+    "ko": "모집 일정",
+    "en": "Timeline"
+  },
+  "timeline": [
+    {
+      "date": "06.24 (수) 23:59",
+      "label": {
+        "ko": "서류 마감",
+        "en": "Application deadline"
+      }
+    },
+    {
+      "date": "06.26 (금)",
+      "label": {
+        "ko": "서류 합격자 발표",
+        "en": "Screening results"
+      }
+    },
+    {
+      "date": "06.27 – 06.28",
+      "label": {
+        "ko": "면접",
+        "en": "Interviews"
+      }
+    },
+    {
+      "date": "06.30 (화)",
+      "label": {
+        "ko": "최종 합격자 발표",
+        "en": "Final results"
+      }
+    }
+  ],
+  "eligibilityTitle": {
+    "ko": "지원 자격",
+    "en": "Eligibility"
+  },
+  "eligibility": [
+    {
+      "ko": "연세대학교 재학생 · 휴학생 (전공 무관)",
+      "en": "Yonsei undergraduates on/off leave, any major"
+    },
+    {
+      "ko": "1년(2개 학기) 활동이 가능한 분",
+      "en": "Able to commit to two semesters"
+    },
+    {
+      "ko": "매주 화요일 저녁 정규 세션 참여 가능한 분",
+      "en": "Available for Tuesday evening sessions"
+    },
+    {
+      "ko": "Python 기초 문법 이해 권장 (필수 아님)",
+      "en": "Basic Python recommended, not required"
+    }
+  ],
+  "processTitle": {
+    "ko": "전형 절차",
+    "en": "Process"
+  },
+  "process": [
+    {
+      "step": "01",
+      "title": {
+        "ko": "서류",
+        "en": "Application"
+      },
+      "desc": {
+        "ko": "지원 동기와 학습 계획 중심의 서류를 제출합니다.",
+        "en": "Submit a short application on motivation and learning plan."
+      }
+    },
+    {
+      "step": "02",
+      "title": {
+        "ko": "면접",
+        "en": "Interview"
+      },
+      "desc": {
+        "ko": "15분 내외의 대면 면접으로 열정과 커밋 가능성을 봅니다.",
+        "en": "A ~15-minute conversation about passion and commitment."
+      }
+    },
+    {
+      "step": "03",
+      "title": {
+        "ko": "합류",
+        "en": "Join"
+      },
+      "desc": {
+        "ko": "OT에서 커리큘럼과 팀을 배정받고 활동을 시작합니다.",
+        "en": "Get your curriculum and team at orientation, and begin."
+      }
+    }
+  ]
+}

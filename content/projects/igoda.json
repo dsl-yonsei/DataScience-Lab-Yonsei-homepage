@@ -1,0 +1,50 @@
+{
+  "id": "igoda",
+  "semester": "2026-1",
+  "order": 50,
+  "type": "modeling",
+  "field": "rec",
+  "awarded": false,
+  "thumb": "assets/projects/thumbs/igoda.webp",
+  "file": "assets/projects/igoda.pdf",
+  "title": {
+    "ko": "IGODA — 의도 임베딩 기반 광고 추천",
+    "en": "IGODA — Intent-Embedding Ad Recommendation"
+  },
+  "summary": {
+    "ko": "쿠키 제한 환경에서 행동 로그와 텍스트 의도 정보를 결합한 CTR 추천 모델",
+    "en": "A CTR model combining behavior logs with text-based intent embeddings for cookie-limited environments"
+  },
+  "overview": {
+    "ko": "추천시스템팀은 쿠키 기반 데이터가 제한되는 환경에서의 광고 추천 성능 저하 문제를 해결하기 위해, 사용자 행동 데이터와 텍스트 기반 의도 정보를 결합한 추천 모델을 설계했습니다. 먼저 전체 시퀀스 데이터를 활용한 Transformer 기반 모델(BST)로 이론적 상한 성능을 정의한 뒤, 실제 광고 환경을 반영한 sparse 조건에서 DeepFM 기반 Baseline을 구축했습니다. 사용자 행동 로그로부터 생성한 퍼널 기반 파생 변수를 자연어 템플릿으로 변환하고 Sentence Transformer로 임베딩한 ‘의도 임베딩 피처’를 추가한 Enhanced 모델을 설계했습니다. 비교 결과, 제안 모델은 특히 sparse 유저 그룹에서 AUC가 유의미하게 개선되며 상한 성능에 근접하는 수준까지 성능을 회복함을 확인했습니다.",
+    "en": "The RecSys team tackled ad-recommendation degradation in cookie-limited settings by combining behavior data with text-based intent. A Transformer model (BST) on full sequences defined the upper bound; a DeepFM baseline was built under realistic sparse conditions, then enhanced with ‘intent embedding features’ — funnel-derived variables converted to natural-language templates and embedded with Sentence Transformers. The enhanced model significantly improved AUC for sparse user groups, approaching the upper bound."
+  },
+  "tech": [
+    "DeepFM",
+    "BST",
+    "Sentence Transformer",
+    "PyTorch"
+  ],
+  "result": {
+    "ko": "Sparse 유저 그룹에서 AUC 유의미 개선 · 상한 성능 근접 회복",
+    "en": "Significant AUC gains on sparse user groups, recovering near-upper-bound performance"
+  },
+  "team": [
+    {
+      "name": "안재민",
+      "cohort": null
+    },
+    {
+      "name": "이재원",
+      "cohort": null
+    },
+    {
+      "name": "조재현",
+      "cohort": null
+    },
+    {
+      "name": "현승원",
+      "cohort": null
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "id": "eda-sports",
+  "semester": "2026-1",
+  "order": 80,
+  "type": "eda",
+  "field": "da",
+  "awarded": false,
+  "thumb": "assets/projects/thumbs/eda-sports.webp",
+  "file": null,
+  "title": {
+    "ko": "WHO IS THE BEST F1 DRIVER?",
+    "en": "Who Is the Best F1 Driver?"
+  },
+  "summary": {
+    "ko": "Formula 1 랩 단위 주행 데이터로 드라이버 성과의 구조적 요인을 분해한 EDA",
+    "en": "Decomposing what drives F1 driver performance using lap-level race data"
+  },
+  "overview": {
+    "ko": "스포츠팀은 Formula 1 공식 레이스 데이터를 기반으로 드라이버 성과를 구성하는 핵심 요인을 정량적으로 분해·분석했습니다. 단순한 최종 순위나 포인트가 아닌, 랩 단위 주행 데이터와 레이스 이벤트 로그를 활용해 드라이버 간 성과 차이가 발생하는 구조적 원인을 탐색했습니다. 랩타임 분포, 타이어 스틴트별 성능 변화, 추월 및 트랙 포지션 변동, DNF 및 랩 손실 등 주요 퍼포먼스 지표를 전처리·표준화한 뒤 시즌·서킷·드라이버 단위로 EDA를 수행했고, 단일 성적 지표로는 포착되지 않는 주행 페이스 안정성, 타이어 관리 능력, 레이스 리스크 노출 정도를 계량적으로 비교·시각화했습니다. 일부 지표에 대해서는 파생 지표를 설계해 드라이버의 ‘안정성(Stability)’과 ‘일관성(Consistency)’을 수치화했으며, 동일한 포인트 획득 성과를 보이더라도 성과의 질적 차이가 존재함을 확인했습니다.",
+    "en": "The sports team quantitatively decomposed the key factors behind Formula 1 driver performance using official race data. Rather than final standings or points, it used lap-level telemetry and race event logs to explore the structural causes of performance gaps. Lap-time distributions, stint-by-stint tire performance, overtakes and track-position changes, DNFs and lost laps were preprocessed and standardized, then explored by season, circuit and driver. The team compared and visualized pace stability, tire management and race-risk exposure — dimensions a single results metric cannot capture — and designed derived “Stability” and “Consistency” indices, showing that drivers with identical points can differ markedly in the quality of their performance."
+  },
+  "tech": [
+    "Python",
+    "EDA",
+    "Formula 1 레이스 데이터"
+  ],
+  "result": {
+    "ko": "F1 드라이버 평가를 결과 중심에서 과정 중심으로 확장하고, 복합 성과 지표 설계의 중요성을 제시했습니다.",
+    "en": "Extended F1 driver evaluation from outcomes to process, highlighting the value of composite performance metrics."
+  },
+  "team": [
+    {
+      "name": "신태희",
+      "cohort": 14
+    },
+    {
+      "name": "구기현",
+      "cohort": 14
+    },
+    {
+      "name": "신동준",
+      "cohort": 14
+    },
+    {
+      "name": "이건일",
+      "cohort": 14
+    },
+    {
+      "name": "김시원",
+      "cohort": 15
+    },
+    {
+      "name": "박현진",
+      "cohort": 15
+    }
+  ]
+}

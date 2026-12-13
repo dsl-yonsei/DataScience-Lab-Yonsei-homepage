@@ -1,0 +1,57 @@
+{
+  "id": "eda-media",
+  "semester": "2026-1",
+  "order": 100,
+  "type": "eda",
+  "field": "nlp",
+  "awarded": false,
+  "thumb": "assets/projects/thumbs/eda-media.webp",
+  "file": null,
+  "title": {
+    "ko": "구조, 의미, 그리고 맥락: 가사로 조명한 한국 대중가요 30년의 지형도",
+    "en": "Structure, Meaning and Context: 30 Years of K-pop Through Its Lyrics"
+  },
+  "summary": {
+    "ko": "1996~2025 멜론 월간차트 가사를 NLP로 분해해 한국 대중가요의 패러다임 전환을 추적",
+    "en": "Tracing the paradigm shift in Korean pop lyrics with NLP on 30 years of Melon monthly charts"
+  },
+  "overview": {
+    "ko": "미디어팀은 1996년부터 2025년까지의 멜론 월간차트 데이터를 활용해 한국 대중가요 가사의 변화 과정을 구조적·의미적 관점에서 정량적으로 분해하고 분석했습니다. 30년 시계열 텍스트 데이터에 자연어 처리 기법을 적용해 최근 대두된 ‘이지 리스닝’ 트렌드와 언어 혼용 현상의 실체를 데이터로 탐색했습니다. 분석 결과, 신곡 진입 장벽이 높아지는 차트 고착화 속에서 가사가 ‘읽고 이해하는 문학적 서사’에서 ‘듣고 즐기는 소리의 질감’으로 패러다임이 전환되었음을 확인했습니다. 거시적으로는 정보 밀도와 영어 비중이 폭발적으로 증가하며 의미보다 청각적 쾌감을 중시하는 경향이 뚜렷해졌고, 미시적으로는 IMF나 코로나19 같은 사회적 사건이 ‘방’, ‘혼자’ 같은 개인의 라이프스타일과 미시적 공간의 변화로 치환되어 투영됨을 규명했습니다. 또한 여성 화자의 서사가 수동적 기다림에서 주체적 능동성으로 변화하는 과정을 젠더 주체성 지수로 수치화해 입증했습니다.",
+    "en": "The media team quantitatively decomposed how Korean pop lyrics changed structurally and semantically using Melon monthly chart data from 1996 to 2025. Applying NLP to 30 years of text, it examined the recent “easy listening” trend and code-mixing with data. Amid chart entrenchment that raises the barrier for new songs, lyrics shifted from “literary narratives to read and understand” to “sonic texture to hear and enjoy.” Macro-level, information density and English share rose sharply as auditory pleasure overtook meaning; micro-level, major events such as the IMF crisis and COVID-19 were refracted into personal lifestyles and intimate spaces (“room,” “alone”). A gender-agency index also showed female narrators moving from passive waiting to active agency."
+  },
+  "tech": [
+    "Python",
+    "NLP",
+    "멜론 월간차트 (1996–2025)"
+  ],
+  "result": {
+    "ko": "한국 대중가요 가사가 언어 장벽을 낮추는 동시에 직관적 청각 감각을 극대화하는 방향으로 진화해 왔음을 데이터로 입증했습니다.",
+    "en": "Demonstrated with data that K-pop lyrics have evolved to lower language barriers while maximizing intuitive auditory appeal."
+  },
+  "team": [
+    {
+      "name": "조재우",
+      "cohort": 14
+    },
+    {
+      "name": "조재현",
+      "cohort": 14
+    },
+    {
+      "name": "김정민",
+      "cohort": 15
+    },
+    {
+      "name": "이은민",
+      "cohort": 15
+    },
+    {
+      "name": "조유빈",
+      "cohort": 15
+    },
+    {
+      "name": "현승원",
+      "cohort": 15
+    }
+  ]
+}

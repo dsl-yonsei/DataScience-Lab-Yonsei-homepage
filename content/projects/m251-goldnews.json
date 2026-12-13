@@ -1,0 +1,54 @@
+{
+  "id": "m251-goldnews",
+  "semester": "2025-1",
+  "order": 40,
+  "type": "modeling",
+  "field": "nlp",
+  "awarded": false,
+  "thumb": "assets/projects/thumbs/m251-goldnews.webp",
+  "file": null,
+  "title": {
+    "ko": "금 나와라 뚝딱!",
+    "en": "Beginner-Friendly Economic News Assistant"
+  },
+  "summary": {
+    "ko": "경제 초보자를 위한 뉴스 요약·용어 설명·유사 뉴스 검색 개인화 시스템",
+    "en": "Personalized economic-news summaries, term explanations and similar-article search for beginners"
+  },
+  "overview": {
+    "ko": "NLP2팀은 경제 이해도가 낮은 사용자도 쉽게 접근할 수 있도록 네이버 경제뉴스 데이터를 수집하고 주요 내용을 요약해 초보자 친화적인 설명을 제공하는 시스템을 구축했습니다. LLM 기반 용어 추출과 RAG 기반 용어 설명 모듈, NER 기반 유사 뉴스 검색, 사용자의 관심 기업·인물 중심 쿼리 확장 기능을 통해 개인화된 금융 뉴스 탐색을 구현했습니다.",
+    "en": "NLP2 built a system that collects Naver economic news and summarizes it with beginner-friendly explanations for readers with low financial literacy. LLM-based term extraction with a RAG explanation module, NER-based similar-news search, and query expansion around users’ companies and people of interest enable personalized financial-news exploration."
+  },
+  "tech": [
+    "LLM",
+    "RAG",
+    "NER",
+    "Python"
+  ],
+  "result": {
+    "ko": "요약·용어 설명·유사 뉴스 탐색을 결합해 경제 초보자를 위한 개인화 뉴스 탐색 경험을 구현했습니다.",
+    "en": "Combined summarization, term explanation and similar-news search into a personalized experience for beginners."
+  },
+  "team": [
+    {
+      "name": "김지은",
+      "cohort": 12
+    },
+    {
+      "name": "조정흠",
+      "cohort": 12
+    },
+    {
+      "name": "백승이",
+      "cohort": 13
+    },
+    {
+      "name": "이채원",
+      "cohort": 13
+    },
+    {
+      "name": "한연주",
+      "cohort": 13
+    }
+  ]
+}

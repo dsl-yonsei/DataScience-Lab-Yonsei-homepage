@@ -1,0 +1,51 @@
+{
+  "id": "m252-welfare",
+  "semester": "2025-2",
+  "order": 40,
+  "type": "modeling",
+  "field": "nlp",
+  "awarded": false,
+  "thumb": "assets/projects/thumbs/m252-welfare.webp",
+  "file": null,
+  "title": {
+    "ko": "AI 기반 음성 인식 및 복지정책 추천 시스템",
+    "en": "Voice-Based Welfare Policy Recommendation"
+  },
+  "summary": {
+    "ko": "STT → 벡터 검색 → TTS로 이어지는 음성 복지정책 안내 파이프라인",
+    "en": "An STT → vector search → TTS pipeline that answers welfare-policy questions by voice"
+  },
+  "overview": {
+    "ko": "NLP1팀은 음성 기반 복지정책 검색을 목표로 STT·벡터 검색·TTS까지 이어지는 End-to-End AI 파이프라인을 구축했습니다. Faster-Whisper와 OpenAI Whisper로 한국어 최적화 음성 인식을 구현하고, BGE-m3 임베딩과 Qdrant 벡터 데이터베이스로 의미 기반 정책 매칭을 수행했습니다. Edge TTS와 SpeechT5로 추천 결과를 자연스러운 한국어 음성으로 변환했으며, 전체 파이프라인은 FastAPI 기반 API로 통합되어 음성 입력 → 텍스트 변환 → 정책 추천 → 음성 응답까지 평균 3~4초 내에 처리됩니다.",
+    "en": "NLP1 built an end-to-end voice pipeline for welfare-policy search: Korean-optimized speech recognition with Faster-Whisper and OpenAI Whisper, semantic policy matching with BGE-m3 embeddings in a Qdrant vector database, and natural Korean speech output via Edge TTS and SpeechT5. Integrated as a FastAPI service, the system goes from voice input to spoken recommendation in about 3–4 seconds."
+  },
+  "tech": [
+    "Whisper · Faster-Whisper",
+    "BGE-m3",
+    "Qdrant",
+    "Edge TTS · SpeechT5",
+    "FastAPI"
+  ],
+  "result": {
+    "ko": "복잡한 복지정책 정보를 음성 인터페이스로 접근 가능하게 해 디지털 소외계층의 정책 탐색을 돕는 시스템을 제안했습니다.",
+    "en": "Made complex welfare information reachable by voice, helping digitally underserved users find policies."
+  },
+  "team": [
+    {
+      "name": "김선기",
+      "cohort": 13
+    },
+    {
+      "name": "이진우",
+      "cohort": 13
+    },
+    {
+      "name": "신지원",
+      "cohort": 14
+    },
+    {
+      "name": "조재현",
+      "cohort": 14
+    }
+  ]
+}

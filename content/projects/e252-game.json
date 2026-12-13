@@ -1,0 +1,54 @@
+{
+  "id": "e252-game",
+  "semester": "2025-2",
+  "order": 90,
+  "type": "eda",
+  "field": "da",
+  "awarded": false,
+  "thumb": "assets/projects/thumbs/e252-game.webp",
+  "file": null,
+  "title": {
+    "ko": "게임 퍼블리셔 유튜브 콘텐츠 마케팅 전략 연구",
+    "en": "YouTube Content Marketing Strategies of Game Publishers"
+  },
+  "summary": {
+    "ko": "IGDB·YouTube·Google Trends를 결합해 영상 유형·업로드 시점이 게이머 관심도에 미치는 효과를 추정",
+    "en": "Estimating how video type and timing move gamer interest, using IGDB, YouTube and Google Trends"
+  },
+  "overview": {
+    "ko": "마케팅팀은 글로벌 AAA 퍼블리셔들의 유튜브 콘텐츠 전략이 게이머 관심도 변화에 어떤 영향을 미치는지 분석하기 위해 IGDB·YouTube API·Google Trends 데이터를 통합한 정량 분석을 수행했습니다. 퍼블리셔의 포트폴리오 규모·플랫폼·장르·언어 다양성을 바탕으로 PCA와 K-means 클러스터링으로 유형을 세분화한 뒤, 콘텐츠 공개 전후의 검색량 변화를 Mixed-Effect ITS 모델로 추정해 트레일러·개발자 콘텐츠·시네마틱 등 영상 유형별 효과를 비교했습니다. 트레일러는 즉각적 관심 상승 효과가 가장 컸고 최근에는 개발자 콘텐츠와 시네마틱의 영향력도 빠르게 증가했으며, 출시 90일 이상 이전 업로드는 효과가 크게 감소했습니다.",
+    "en": "The marketing team quantified how global AAA publishers’ YouTube strategies shift gamer interest by combining IGDB, YouTube API and Google Trends data. Publishers were segmented with PCA and K-means on portfolio size, platforms, genres and languages, and a mixed-effect interrupted-time-series model estimated search-volume changes around each upload by video type. Trailers produced the largest immediate lift, developer and cinematic content have been gaining influence, and uploads more than 90 days before launch lost most of their effect."
+  },
+  "tech": [
+    "YouTube API · IGDB",
+    "Google Trends",
+    "PCA · K-means",
+    "Mixed-Effect ITS"
+  ],
+  "result": {
+    "ko": "AAA는 다국어·멀티플랫폼 트레일러, 중소형은 장르 특화 개발자 콘텐츠, 신규 퍼블리셔는 장기 예열 니치 타깃 전략이 효과적임을 제시했습니다.",
+    "en": "Recommended multilingual trailer campaigns for AAA, genre-focused developer content for mid-size, and long-lead niche strategies for new publishers."
+  },
+  "team": [
+    {
+      "name": "송채은",
+      "cohort": 13
+    },
+    {
+      "name": "박세현",
+      "cohort": 13
+    },
+    {
+      "name": "이승현",
+      "cohort": 13
+    },
+    {
+      "name": "박창용",
+      "cohort": 14
+    },
+    {
+      "name": "조재현",
+      "cohort": 14
+    }
+  ]
+}

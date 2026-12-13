@@ -1,0 +1,59 @@
+{
+  "id": "eda-education",
+  "semester": "2026-1",
+  "order": 120,
+  "type": "eda",
+  "field": "da",
+  "awarded": false,
+  "thumb": "assets/projects/thumbs/eda-education.webp",
+  "file": null,
+  "title": {
+    "ko": "같은 점수, 다른 과정: 과정 기반 문항·학습자 단위 분석",
+    "en": "Same Score, Different Process: Process-Based Item & Learner Analysis"
+  },
+  "summary": {
+    "ko": "산타토익 EdNet 데이터로 문항 ‘혼란도’를 정의하고 학습 행동 기반으로 학습자를 군집화",
+    "en": "Defining item “confusion” and clustering learners by process behavior on the EdNet dataset"
+  },
+  "overview": {
+    "ko": "교육팀은 산타토익 EdNet 데이터를 활용해 결과 중심 평가를 넘어 과정 중심 평가로 나아가기 위한 혼란도 지표 설정과 학습 과정 행동변수 기반 학생 군집화를 진행했습니다. 분석은 (1) 문항 단위, (2) 학습자 단위, (3) 문항·학습자 통합 단위로 이루어졌습니다. 문항 단위에서는 문항반응이론(IRT)의 문항 난이도를 결과 난이도로, 응답 시간과 응답 변경 횟수 기반 로지스틱 회귀로 정의한 ‘혼란도’를 과정 난이도로 삼아 문항을 4가지 유형(고난이도-고혼란도 등)으로 분류하고 선지 선택 불확실성, 응답시간 분산, 문항 태그 수, 토익 파트 등을 탐색했습니다. 학습자 단위에서는 학습 연속 일수, 선지 선택 취소율, 자료 재생률 등 행동변수와 IRT 능력을 함께 분석해 4개 집단으로 유형화했으며, 통합 분석에서는 IRT 능력은 비슷하지만 행동 유형이 상이한 두 집단을 집중 비교했습니다.",
+    "en": "The education team used the Santa TOEIC EdNet dataset to move beyond outcome-based assessment: defining an item-level “confusion” index and clustering learners by process behavior. Analysis ran at (1) item, (2) learner and (3) combined levels. For items, IRT difficulty served as outcome difficulty while a logistic-regression “confusion” score built from response time and answer changes served as process difficulty, yielding four item types and exploration of choice uncertainty, response-time variance, tag counts and TOEIC parts. For learners, streak days, answer-cancel rate and material replay rate were combined with IRT ability to form four clusters; the combined analysis focused on two groups with similar ability but distinct behavior."
+  },
+  "tech": [
+    "Python",
+    "IRT",
+    "Logistic Regression",
+    "Clustering",
+    "EdNet"
+  ],
+  "result": {
+    "ko": "점수 등 결과 수치를 넘어선 과정 중심 평가의 가능성을 제시했습니다.",
+    "en": "Showed the potential of process-based assessment beyond raw scores."
+  },
+  "team": [
+    {
+      "name": "김서윤",
+      "cohort": 14
+    },
+    {
+      "name": "윤동영",
+      "cohort": 14
+    },
+    {
+      "name": "박성하",
+      "cohort": 15
+    },
+    {
+      "name": "배소윤",
+      "cohort": 15
+    },
+    {
+      "name": "이세원",
+      "cohort": 15
+    },
+    {
+      "name": "이지원",
+      "cohort": 15
+    }
+  ]
+}

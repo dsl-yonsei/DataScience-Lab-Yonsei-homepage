@@ -1,0 +1,55 @@
+{
+  "id": "chim-avatar",
+  "semester": "2026-1",
+  "order": 30,
+  "type": "modeling",
+  "field": "mm",
+  "awarded": false,
+  "thumb": "assets/projects/thumbs/chim-avatar.webp",
+  "file": "assets/projects/chim-avatar.pdf",
+  "title": {
+    "ko": "침멀토론: 침착맨 아바타 서비스",
+    "en": "Chim-Mul Debate: Real-time Persona Avatar Service"
+  },
+  "summary": {
+    "ko": "외형·말투·목소리·사고 패턴까지 학습한 디지털 아바타와의 실시간 멀티모달 인터랙션",
+    "en": "Real-time multimodal interaction with a digital avatar that learns a person’s look, voice and reasoning style"
+  },
+  "overview": {
+    "ko": "멀티모달팀은 특정 인물의 외형, 말투, 목소리, 고유한 사고 패턴을 학습한 디지털 아바타와 실시간으로 상호작용하는 멀티모달 파이프라인을 구축했습니다. 2020년 종료된 ‘침펄토론’ 콘텐츠를 기술적 재현의 첫 타겟으로 삼아, 12개 영상 소스와 밈 사전으로 약 5,000쌍의 QA 데이터셋을 구축하고 Kiwi·Gemini API로 페르소나를 모델링했습니다. Whisper 실시간 STT → RAG·LoRA를 적용한 Qwen3-4B 답변 생성 → ElevenLabs 음성 클로닝·ANAM 립싱크 렌더링으로 이어지는 끕김 없는 리얼타임 인터랙션을 구현했습니다. 평가 결과 RAG 기반 Qwen 4B 모델이 페르소나 일치도와 내용 정합성에서 가장 우수한 성능을 보였습니다.",
+    "en": "The multimodal team built a real-time pipeline for interacting with a digital avatar that learns a specific person’s appearance, speech, voice and reasoning patterns, recreating the ended ‘Chim-Peol Debate’ content. ~5,000 QA pairs from 12 video sources and a meme dictionary powered persona modeling (Kiwi, Gemini API); the system chains Whisper STT → RAG/LoRA-tuned Qwen3-4B → ElevenLabs voice cloning + ANAM lip-sync for seamless real-time interaction. RAG-based Qwen 4B scored best on persona alignment and content consistency."
+  },
+  "tech": [
+    "Whisper",
+    "Qwen3-4B",
+    "RAG · LoRA",
+    "ElevenLabs",
+    "ANAM"
+  ],
+  "result": {
+    "ko": "개인화된 페르소나 아바타와의 실시간 상호작용 가능성을 입증하고, B2C/B2B 수익화 모델을 설계해 서비스 확장 가능성을 제시했습니다.",
+    "en": "Proved real-time personalized persona interaction is feasible and proposed B2C/B2B monetization models."
+  },
+  "team": [
+    {
+      "name": "이건일",
+      "cohort": 14
+    },
+    {
+      "name": "여준호",
+      "cohort": 14
+    },
+    {
+      "name": "조재우",
+      "cohort": 14
+    },
+    {
+      "name": "이은민",
+      "cohort": 15
+    },
+    {
+      "name": "백가은",
+      "cohort": 15
+    }
+  ]
+}

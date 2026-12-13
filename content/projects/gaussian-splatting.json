@@ -1,0 +1,55 @@
+{
+  "id": "gaussian-splatting",
+  "semester": "2026-1",
+  "order": 40,
+  "type": "modeling",
+  "field": "gen",
+  "awarded": false,
+  "thumb": "assets/projects/thumbs/gaussian-splatting.webp",
+  "file": "assets/projects/gaussian-splatting.pdf",
+  "title": {
+    "ko": "3D Gaussian Splatting: 실내 공간 3D 생성",
+    "en": "3D Gaussian Splatting: Indoor Space Reconstruction"
+  },
+  "summary": {
+    "ko": "3~7장의 실내 사진만으로 공간을 3D로 재구성하는 가상 투어 시스템",
+    "en": "A virtual-tour system reconstructing indoor spaces in 3D from only 3–7 photos"
+  },
+  "overview": {
+    "ko": "생성모델팀은 적은 수의 실내 이미지로 공간을 3차원으로 재구성하는 기술을 기반으로, 부동산·실내공간을 비대면으로 파악할 수 있는 가상 투어 시스템을 구축했습니다. 2D 매물 사진만으로는 내부 구조를 이해하기 어렵다는 문제의식에서 출발해, 3D Gaussian Splatting을 중심으로 DUSt3R·MASt3R로 초기 구조와 카메라 포즈를 안정적으로 추정하고 InstantSplat 파이프라인과 결합해 실시간에 가까운 3D 시각화를 구현했습니다. 카페 리뷰·부동산 매물 이미지로 데이터셋을 구축했으며, 스마트폰으로 찍은 3~7장의 사진만으로도 공간의 형태와 분위기를 파악할 수 있음을 확인했습니다. 사용자가 직접 이미지를 업로드해 결과를 확인할 수 있는 Gradio 웹 UI도 제작했습니다.",
+    "en": "The generative-model team built a virtual-tour system that reconstructs indoor spaces in 3D from a handful of photos. Centered on 3D Gaussian Splatting, DUSt3R/MASt3R estimate initial structure and camera poses from few images, combined with the InstantSplat pipeline for near-real-time visualization. With curated cafe-review and real-estate images, 3–7 smartphone photos sufficed to convey a space’s shape and feel; a Gradio web UI lets users upload images and explore results."
+  },
+  "tech": [
+    "3D Gaussian Splatting",
+    "DUSt3R",
+    "MASt3R",
+    "InstantSplat",
+    "Gradio"
+  ],
+  "result": {
+    "ko": "소수 이미지 기반 실내 3D 재구성 가능성을 확인하고, 원룸·인테리어·부동산 분야 가상투어 서비스의 프로토타입을 제시했습니다.",
+    "en": "Validated few-shot indoor 3D reconstruction and delivered a prototype for real-estate/interior virtual tours."
+  },
+  "team": [
+    {
+      "name": "신지원",
+      "cohort": null
+    },
+    {
+      "name": "배연욱",
+      "cohort": null
+    },
+    {
+      "name": "이세원",
+      "cohort": null
+    },
+    {
+      "name": "이윤서",
+      "cohort": null
+    },
+    {
+      "name": "황수민",
+      "cohort": null
+    }
+  ]
+}

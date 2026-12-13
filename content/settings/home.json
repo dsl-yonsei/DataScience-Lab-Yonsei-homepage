@@ -1,0 +1,127 @@
+{
+  "heroEyebrow": {
+    "ko": "연세대학교 데이터 사이언스 학회",
+    "en": "YONSEI UNIVERSITY DATA SCIENCE SOCIETY"
+  },
+  "heroTitle": {
+    "ko": "데이터로 문제를 정의하고,\n모델로 답을 증명합니다",
+    "en": "We frame problems with data,\nand prove answers with models"
+  },
+  "heroSub": {
+    "ko": "Data Science Lab은 머신러닝·딥러닝·데이터 분석을 함께 공부하고, 실제 데이터로 프로젝트를 완성하는 연세대학교 중앙 데이터 사이언스 학회입니다.",
+    "en": "Data Science Lab is Yonsei University’s data science society — studying ML, deep learning and analytics together, and shipping projects on real-world data."
+  },
+  "ctaProjects": {
+    "ko": "프로젝트 보기",
+    "en": "See projects"
+  },
+  "stats": [
+    {
+      "value": "2019",
+      "label": {
+        "ko": "창립",
+        "en": "Founded"
+      }
+    },
+    {
+      "auto": "cohort",
+      "value": "16기",
+      "valueEn": "16th",
+      "label": {
+        "ko": "활동 기수",
+        "en": "Cohort"
+      }
+    },
+    {
+      "auto": "people",
+      "value": "270+",
+      "label": {
+        "ko": "누적 학회원",
+        "en": "Alumni & members"
+      }
+    },
+    {
+      "value": "85+",
+      "label": {
+        "ko": "완료 프로젝트",
+        "en": "Projects shipped"
+      }
+    },
+    {
+      "value": "20+",
+      "label": {
+        "ko": "대외 수상",
+        "en": "Awards"
+      }
+    }
+  ],
+  "partnersLabel": {
+    "ko": "기업 연계 프로젝트 파트너",
+    "en": "INDUSTRY PROJECT PARTNERS"
+  },
+  "partnerLogos": [
+    "assets/partners/logo-1.png",
+    "assets/partners/logo-2.png",
+    "assets/partners/logo-3.png",
+    "assets/partners/logo-4.png",
+    "assets/partners/logo-5.png",
+    "assets/partners/logo-6.png",
+    "assets/partners/logo-7.png",
+    "assets/partners/logo-8.png",
+    "assets/partners/logo-9.png"
+  ],
+  "pillarsTitle": {
+    "ko": "학회 활동",
+    "en": "What we do"
+  },
+  "pillars": [
+    {
+      "title": {
+        "ko": "정규 세션",
+        "en": "Weekly sessions"
+      },
+      "desc": {
+        "ko": "머신러닝 기초부터 딥러닝 심화, 최신 논문 리뷰까지 매주 화요일 학회원이 직접 이끄는 커리큘럼을 운영합니다.",
+        "en": "Member-led weekly curriculum — from ML fundamentals to deep learning and paper reviews, every Tuesday."
+      }
+    },
+    {
+      "title": {
+        "ko": "프로젝트",
+        "en": "Projects"
+      },
+      "desc": {
+        "ko": "EDA·모델링·기업연계 세 가지 필수 프로젝트를 통해 문제 정의부터 모델링, 발표까지 완주합니다.",
+        "en": "Three required projects — EDA, modeling, and industry collaboration — from problem framing to final presentation."
+      }
+    },
+    {
+      "title": {
+        "ko": "학술활동",
+        "en": "Academic activities"
+      },
+      "desc": {
+        "ko": "딥러닝 스터디, 심화 스터디, 그리고 공모전 참가, 연말 알럼나이 개더링 나잇까지, 다양한 활동을 진행합니다.",
+        "en": "Deep learning study groups, advanced studies, competitions, and our year-end alumni gathering night."
+      }
+    }
+  ],
+  "featuredTitle": {
+    "ko": "대표 프로젝트",
+    "en": "Featured projects"
+  },
+  "partnerCta": {
+    "title": {
+      "ko": "기업과 함께 성장합니다",
+      "en": "We grow with industry partners"
+    },
+    "desc": {
+      "ko": "산학 프로젝트, 데이터 제공, 특강·멘토링, 채용 연계까지 — DSL과 협력할 방법을 찾아보세요.",
+      "en": "Industry projects, data partnerships, guest lectures, and recruiting — find how to work with DSL."
+    },
+    "button": {
+      "ko": "협력 문의하기",
+      "en": "Get in touch"
+    }
+  }
+}

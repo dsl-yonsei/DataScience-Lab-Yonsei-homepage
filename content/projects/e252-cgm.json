@@ -1,0 +1,54 @@
+{
+  "id": "e252-cgm",
+  "semester": "2025-2",
+  "order": 120,
+  "type": "eda",
+  "field": "ts",
+  "awarded": false,
+  "thumb": "assets/projects/thumbs/e252-cgm.webp",
+  "file": null,
+  "title": {
+    "ko": "CGM: 연속 혈당 모니터링 데이터를 활용한 혈당 변화 패턴 분석 및 Insulin Sensitivity 정량화",
+    "en": "CGM: Glucose Pattern Analysis and Insulin Sensitivity Quantification"
+  },
+  "summary": {
+    "ko": "세 개의 1형 당뇨 CGM 데이터셋으로 인슐린·탄수화물·심박수가 혈당에 미치는 시간 지연 효과를 모델링",
+    "en": "Modeling the lagged effects of insulin, carbs and heart rate on glucose across three T1D CGM datasets"
+  },
+  "overview": {
+    "ko": "의료팀은 연속혈당모니터링(CGM) 데이터로 인슐린 투여·탄수화물 섭취·심박수 변화가 혈당 패턴에 미치는 영향을 정량 분석하고 개인별 인슐린 민감도를 추정했습니다. PEDAP·BrisT1D·HUPA-UCM 세 개의 국제 1형 당뇨 데이터셋으로 개인별 혈당–인슐린–섭취량 구조를 모델링했으며, Linear Mixed Model과 ARIMA 기반 시계열 모델로 시간 지연 효과와 개인별 인슐린 민감도를 도출했습니다. 나이·체중·BMI·HbA1c 등 개인 특성과 민감도의 상관을 분석하고, 심박수 상승이 인슐린 분포와 작용 속도에 미치는 영향을 정량화해 운동·활동량이 혈당 강하 효율을 높인다는 점을 확인했습니다.",
+    "en": "The medical team used continuous glucose monitoring data to quantify how insulin doses, carbohydrate intake and heart-rate changes shape glucose patterns and to estimate individual insulin sensitivity. Using three international type-1 diabetes datasets (PEDAP, BrisT1D, HUPA-UCM), linear mixed models and ARIMA time-series models captured lagged effects and per-person sensitivity; correlations with age, weight, BMI and HbA1c were examined, and higher heart rate was shown to speed insulin action, confirming that activity improves glucose-lowering efficiency."
+  },
+  "tech": [
+    "Linear Mixed Model",
+    "ARIMA",
+    "PEDAP · BrisT1D · HUPA-UCM",
+    "Python"
+  ],
+  "result": {
+    "ko": "1형 당뇨 환자의 상태별 인슐린 필요량을 객관적으로 산정할 근거를 마련하고 개인 맞춤형 투약 알고리즘으로의 확장 가능성을 제시했습니다.",
+    "en": "Established a basis for objectively estimating insulin needs and a path toward personalized dosing algorithms."
+  },
+  "team": [
+    {
+      "name": "서승범",
+      "cohort": 13
+    },
+    {
+      "name": "박시현",
+      "cohort": 13
+    },
+    {
+      "name": "양재화",
+      "cohort": 13
+    },
+    {
+      "name": "신태희",
+      "cohort": 14
+    },
+    {
+      "name": "여준호",
+      "cohort": 14
+    }
+  ]
+}

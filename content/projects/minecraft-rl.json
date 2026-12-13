@@ -1,0 +1,54 @@
+{
+  "id": "minecraft-rl",
+  "semester": "2026-1",
+  "order": 60,
+  "type": "modeling",
+  "field": "rl",
+  "awarded": false,
+  "thumb": null,
+  "file": "assets/projects/minecraft-rl.pdf",
+  "title": {
+    "ko": "ROAD TO AGI: BEYOND MINECRAFT RL",
+    "en": "ROAD TO AGI: Beyond Minecraft RL"
+  },
+  "summary": {
+    "ko": "마인크래프트에서 생존 전략을 스스로 학습하는 강화학습 에이전트",
+    "en": "RL agents that learn sustainable survival strategies in Minecraft"
+  },
+  "overview": {
+    "ko": "강화학습팀은 마인크래프트라는 자율적인 환경에서 에이전트가 지속 가능한 생존 전략을 스스로 학습하는 프로젝트를 수행했습니다. 복잡한 생존 과업을 사냥·채굴·건축 세 가지 핵심 태스크로 분해해 접근했습니다. 사냥은 PPO와 Dense Reward Shaping으로 몬스터와의 적정 거리를 유지하며 안정적인 원거리 교전 루프를 구현했고, 채굴은 보상 희소성 문제를 해결하기 위해 계층적 강화학습과 내재적 호기심 모듈(ICM)을 도입했으며, 건축은 행동 모방 학습(Behavior Cloning)으로 기초를 잡고 PPO로 미세 조정했습니다. 결론적으로 RL만으로는 무한한 변수와 복잡한 환경을 모두 일반화하는 데 한계가 있음을 확인했고, 외부 지식을 계층적 행동으로 변환하는 RAG 기반 Knowledge-guided Policy를 향후 연구 방향으로 제시했습니다.",
+    "en": "The RL team trained agents to learn sustainable survival strategies in Minecraft, decomposing survival into hunting, mining and building. Hunting used PPO with dense reward shaping for stable ranged combat; mining tackled reward sparsity with hierarchical RL and an intrinsic curiosity module; building bootstrapped with behavior cloning fine-tuned by PPO. The team identified the limits of pure RL in generalizing over Minecraft’s open-ended complexity and proposed a RAG-based knowledge-guided policy as future work toward AGI."
+  },
+  "tech": [
+    "PPO",
+    "Hierarchical RL",
+    "ICM",
+    "Behavior Cloning"
+  ],
+  "result": {
+    "ko": "순수 RL의 일반화 한계를 실증하고, RAG 기반 Knowledge-guided Policy로의 확장 방향을 제시했습니다.",
+    "en": "Demonstrated the generalization limits of pure RL and charted a path toward knowledge-guided policies."
+  },
+  "team": [
+    {
+      "name": "박창용",
+      "cohort": 14
+    },
+    {
+      "name": "황진우",
+      "cohort": 8
+    },
+    {
+      "name": "고서연",
+      "cohort": 14
+    },
+    {
+      "name": "박현진",
+      "cohort": 15
+    },
+    {
+      "name": "최현",
+      "cohort": 15
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": "m252-running",
+  "semester": "2025-2",
+  "order": 10,
+  "type": "modeling",
+  "field": "rec",
+  "awarded": false,
+  "thumb": "assets/projects/thumbs/m252-running.webp",
+  "file": null,
+  "title": {
+    "ko": "러닝코스 추천 시스템",
+    "en": "Running Course Recommendation System"
+  },
+  "summary": {
+    "ko": "서대문구 실제 도로망으로 생성한 3.8만 개 러닝 코스를 개인 선호에 맞춰 추천",
+    "en": "Personalized recommendations over 38k running routes generated from Seodaemun-gu’s real road network"
+  },
+  "overview": {
+    "ko": "추천시스템팀은 서대문구 실제 도로망 데이터를 기반으로 개인 맞춤형 러닝 코스 추천 시스템을 구축했습니다. OSM 기반 도로·지형·CCTV·조도 등 환경 정보를 통합해 표준화된 MegaDB를 구성하고, 경사·안전·경관 등을 가중치로 반영한 커스텀 다익스트라 알고리즘으로 약 3.8만 개의 순환형 러닝 코스를 생성했습니다. 이후 사용자 설문으로 수집한 개인 선호 데이터를 바탕으로 사용자–코스 상호작용 행렬을 구성하고, Two-Tower·KGAT·DCN+DeepFM 등 다양한 추천 모델을 Warm/Cold 환경에서 학습했습니다. 비교 결과 Two-Tower는 빠른 검색 성능을, KGAT는 지식그래프 기반 관계 추론으로 Cold-start에서 강점을, DCN+DeepFM은 복잡한 비선형 특성 조합을 효과적으로 포착했습니다.",
+    "en": "The RecSys team built a personalized running-course recommender on Seodaemun-gu’s real road network. It integrated OSM roads, terrain, CCTV and lighting into a standardized MegaDB and generated ~38k loop courses with a custom Dijkstra weighted by slope, safety and scenery. User preferences collected via surveys formed a user–course interaction matrix, on which Two-Tower, KGAT and DCN+DeepFM models were trained under warm and cold settings: Two-Tower excelled at fast retrieval, KGAT at cold-start via knowledge-graph reasoning, and DCN+DeepFM at capturing complex nonlinear feature interactions."
+  },
+  "tech": [
+    "OpenStreetMap",
+    "Dijkstra",
+    "Two-Tower",
+    "KGAT",
+    "DCN · DeepFM"
+  ],
+  "result": {
+    "ko": "실제 도로 기반 경로 생성과 딥러닝 추천모델을 통합해 사용자 선호를 반영한 정교한 러닝 코스 추천의 가능성을 제시했습니다.",
+    "en": "Showed that real-road route generation and deep recommenders can be combined for fine-grained, preference-aware course recommendation."
+  },
+  "team": [
+    {
+      "name": "이채원",
+      "cohort": 13
+    },
+    {
+      "name": "곽도윤",
+      "cohort": 13
+    },
+    {
+      "name": "송채은",
+      "cohort": 13
+    },
+    {
+      "name": "구기현",
+      "cohort": 14
+    },
+    {
+      "name": "조재우",
+      "cohort": 14
+    }
+  ]
+}

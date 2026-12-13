@@ -1,0 +1,83 @@
+{
+  "title": {
+    "ko": "기업 협력",
+    "en": "Partner with DSL"
+  },
+  "intro": {
+    "ko": "데이터가 있는 곳에 DSL이 있습니다. 실무 데이터로 함께 문제를 풀 파트너를 찾습니다.",
+    "en": "Where there is data, there is DSL. We’re looking for partners to solve real problems together."
+  },
+  "types": [
+    {
+      "title": {
+        "ko": "기업연계 프로젝트",
+        "en": "Industry projects"
+      },
+      "desc": {
+        "ko": "학회원들이 학기 동안 배운 내용과 프로젝트 경험을 바탕으로, 기업과 연계하여 기업에서 원하는 결과를 도출합니다.",
+        "en": "Members apply what they’ve learned to deliver the outcomes partner companies need."
+      }
+    },
+    {
+      "title": {
+        "ko": "데이터 · 인프라 제공",
+        "en": "Data & infra"
+      },
+      "desc": {
+        "ko": "비식별 데이터셋, 클라우드 크레딧 등으로 학회 프로젝트를 지원할 수 있습니다.",
+        "en": "Support projects with anonymized datasets or cloud credits."
+      }
+    },
+    {
+      "title": {
+        "ko": "특강 · 멘토링",
+        "en": "Talks & mentoring"
+      },
+      "desc": {
+        "ko": "현업 데이터 사이언티스트의 특강과 프로젝트 멘토링을 환영합니다.",
+        "en": "Guest lectures and project mentoring from practitioners."
+      }
+    },
+    {
+      "title": {
+        "ko": "채용 연계",
+        "en": "Recruiting"
+      },
+      "desc": {
+        "ko": "수료 학회원 대상 채용 공고 공유와 리크루팅 세션을 진행합니다.",
+        "en": "Share openings and run recruiting sessions with our alumni pool."
+      }
+    }
+  ],
+  "emailLabel": {
+    "ko": "이메일",
+    "en": "Email"
+  },
+  "email": "dslab.yonsei@gmail.com",
+  "channelsLabel": {
+    "ko": "채널",
+    "en": "Channels"
+  },
+  "channels": [
+    {
+      "name": "Phone",
+      "handle": "010-5244-9450"
+    },
+    {
+      "name": "Instagram",
+      "handle": "@dsl_yonsei"
+    },
+    {
+      "name": "GitHub",
+      "handle": "github.com/DataScience-Lab-Yonsei"
+    },
+    {
+      "name": "YouTube",
+      "handle": "youtube.com/@dsl-yonsei"
+    }
+  ],
+  "note": {
+    "ko": "협력 제안은 DSL 공식 이메일로 보내주시면 운영진이 확인 후 회신드립니다.",
+    "en": "Send proposals to the official DSL email — the team will get back to you."
+  }
+}

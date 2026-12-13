@@ -1,0 +1,50 @@
+{
+  "id": "m252-wave",
+  "semester": "2025-2",
+  "order": 60,
+  "type": "modeling",
+  "field": "mm",
+  "awarded": false,
+  "thumb": "assets/projects/thumbs/m252-wave.webp",
+  "file": null,
+  "title": {
+    "ko": "WAVE: 일상의 소리로 나만의 음악을",
+    "en": "WAVE: Image-to-Audio Music Generation"
+  },
+  "summary": {
+    "ko": "이미지의 분위기를 해석해 효과음을 만들고, 이를 악기별로 구조화해 음악으로 확장",
+    "en": "Turns an image’s mood into sound effects, then structures them by instrument into music"
+  },
+  "overview": {
+    "ko": "멀티모달팀은 입력 이미지의 분위기·질감·상황을 해석해 그에 어울리는 효과음과 간단한 음악을 자동 생성하는 image-to-audio 시스템 WAVE를 구축했습니다. 파이프라인은 이미지로부터 소리를 만드는 Image-to-Sound 단계와 생성된 소스를 악기별로 구조화해 음악으로 확장하는 Sound-to-Music 단계로 구성됩니다. Image-to-Sound에서는 AudioLDM2가 가장 자연스럽고 높은 품질의 효과음을 생성한다는 실험 결과를 바탕으로 VLM 기반 이미지→텍스트 프롬프트 변환을 정교하게 설계했고, Sound-to-Music에서는 생성된 사운드를 드럼·기타·베이스·키보드 등 악기로 매핑하고 세션별 soundfont를 적용한 뒤 음계에 맞춰 조합해 하나의 음악으로 재구성했습니다.",
+    "en": "The multimodal team built WAVE, an image-to-audio system that reads a scene’s mood, texture and context and generates matching sound effects and simple music. An Image-to-Sound stage uses VLM-derived prompts with AudioLDM2 (found to yield the most natural, highest-quality effects), and a Sound-to-Music stage maps the generated sounds to drums, guitar, bass and keys, applies per-session soundfonts, and arranges them on a scale into a single track."
+  },
+  "tech": [
+    "AudioLDM2",
+    "VLM",
+    "SoundFont",
+    "Python"
+  ],
+  "result": {
+    "ko": "이미지의 시각적 요소를 청각적 표현으로 변환하는 멀티모달 생성 모델을 구현해 새로운 시각–음향 인터랙션 가능성을 제시했습니다.",
+    "en": "Implemented a multimodal generator that translates visual elements into sound, opening new visual–audio interactions."
+  },
+  "team": [
+    {
+      "name": "박시현",
+      "cohort": 13
+    },
+    {
+      "name": "서승범",
+      "cohort": 13
+    },
+    {
+      "name": "한연주",
+      "cohort": 13
+    },
+    {
+      "name": "이재원",
+      "cohort": 14
+    }
+  ]
+}

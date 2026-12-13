@@ -1,0 +1,54 @@
+{
+  "id": "irma-agent",
+  "semester": "2026-1",
+  "order": 20,
+  "type": "modeling",
+  "field": "nlp",
+  "awarded": true,
+  "thumb": "assets/projects/thumbs/irma-agent.webp",
+  "file": "assets/projects/irma-agent.pdf",
+  "title": {
+    "ko": "IRMA: Administrative Agent",
+    "en": "IRMA: Administrative Agent"
+  },
+  "summary": {
+    "ko": "사용자 의도를 능동적으로 파악해 행정 서비스를 연결하는 멀티 에이전트 시스템",
+    "en": "A multi-agent system that proactively routes citizens to the right administrative services"
+  },
+  "overview": {
+    "ko": "NLP2팀은 분절적인 민원 서비스와 수동적 챗봇의 한계를 극복하기 위해, 사용자의 맥락과 의도를 능동적으로 파악해 최적의 행정 서비스를 연결하는 Interactive Routing Multi-Agent(IRMA) 시스템을 구축했습니다. LangGraph 기반으로 Supervisor·Knowledge·Action 세 에이전트가 계층적으로 결합된 구조를 채택했으며, 약 2만 건의 고신뢰 공공 데이터로 자체 구축한 Supabase DB와 NLP Mapping Tool로 정교한 서비스 탐색을 수행합니다. 1,200개 난이도별 평가셋에서 JSON 파싱·검색 모두 70% 이상의 정합성을 기록했고, 개발·실험 전 과정을 약 10달러 내외의 비용으로 완수해 경제성을 입증했습니다.",
+    "en": "NLP2 built IRMA (Interactive Routing Multi-Agent), which proactively interprets user context and routes citizens to optimal administrative services. Built on LangGraph with hierarchical Supervisor / Knowledge / Action agents, a self-built Supabase DB of ~20k high-trust public records, and a custom NLP mapping tool. Scored 70%+ consistency on a 1,200-item benchmark for both JSON parsing and retrieval, with total development cost around $10."
+  },
+  "tech": [
+    "LangGraph",
+    "Supabase",
+    "Python",
+    "LLM"
+  ],
+  "result": {
+    "ko": "행정안전부 “AI 기반 민원 서비스 혁신” 공모전 우수상 수상 · 평가셋 정합성 70%+ · 총비용 약 $10",
+    "en": "Excellence award at the MOIS AI civil-service innovation competition; 70%+ benchmark consistency at ~$10 total cost"
+  },
+  "team": [
+    {
+      "name": "Dongjune Shin",
+      "cohort": 14
+    },
+    {
+      "name": "Seoyoon Kim",
+      "cohort": 14
+    },
+    {
+      "name": "Jungmin Kim",
+      "cohort": 15
+    },
+    {
+      "name": "Siwon Kim",
+      "cohort": 15
+    },
+    {
+      "name": "Jiwon Lee",
+      "cohort": 15
+    }
+  ]
+}
