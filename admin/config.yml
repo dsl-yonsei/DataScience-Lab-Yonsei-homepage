@@ -7,7 +7,7 @@
 # =====================================================================
 backend:
   name: github
-  repo: hoohdini/DataScience-Lab-Yonsei-homepage
+  repo: dsl-yonsei/DataScience-Lab-Yonsei-homepage
   branch: main
   base_url: https://dsl-yonsei.com
   auth_endpoint: api/auth
